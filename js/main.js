@@ -4,48 +4,53 @@
   var LANGS = ["ru", "uz", "en"];
   var APP_READY = true;   // true — когда кабинет app.innily.com опубликован (cabinet/, wrangler deploy)
   var DICT = window.I18N || {};
-  var lang = "ru";
+  var lang = LANGS.indexOf(document.documentElement.lang) >= 0 ? document.documentElement.lang : "ru";
 
   // ---------- язык ----------
-  // русский текст — из самой страницы (запоминаем при загрузке)
-  document.querySelectorAll("[data-i18n]").forEach(function (el) {
-    var k = el.getAttribute("data-i18n");
-    if (!(k in DICT.ru)) DICT.ru[k] = el.textContent.trim();
-  });
-
+  // Страницы /, /uz/, /en/ — готовый HTML (build_site.py), тексты на странице уже на своём языке.
+  // Словарь нужен только для подписей скриншотов, «живых» событий и надписи «Мой кабинет».
   function tr(key) {
-    return (DICT[lang] && DICT[lang][key]) || DICT.ru[key] || "";
+    return (DICT[lang] && DICT[lang][key]) || (DICT.ru && DICT.ru[key]) || "";
   }
 
   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* без хранилища — не страшно */ } }
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function keep(k, v) { try { sessionStorage.setItem(k, v); } catch (e) { /* нет — не страшно */ } }
+  function read(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
 
-  function setLang(next, save) {
-    lang = LANGS.indexOf(next) >= 0 ? next : "ru";
-    document.documentElement.lang = lang;
-    document.title = tr("title");
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      var v = tr(el.getAttribute("data-i18n"));
-      if (v) el.textContent = v;
-    });
-    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
-      el.alt = tr(el.getAttribute("data-i18n-alt"));
-    });
-    document.querySelectorAll(".lang button").forEach(function (b) {
-      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
-    });
-    showShot(current, true);
-    // ссылки на кабинет (app.innily.com) открывают его на том же языке;
-    // пока кабинет не опубликован (APP_READY = false) — ведут к форме заявки на этой странице
-    document.querySelectorAll("[data-app]").forEach(function (a) {
-      a.href = APP_READY ? "https://app.innily.com/" + a.getAttribute("data-app") + "?lang=" + lang : "#top";
-    });
-    if (save) store("innlyra_lang", lang);
-  }
-
-  document.querySelectorAll(".lang button").forEach(function (b) {
-    b.addEventListener("click", function () { setLang(b.dataset.lang, true); });
+  // выбор языка запоминаем, но сами никуда не перенаправляем (язык браузера не определяет страницу)
+  document.querySelectorAll(".lang a").forEach(function (a) {
+    a.addEventListener("click", function () { store("innlyra_lang", a.dataset.lang); });
   });
+
+  // ---------- метки кампании: utm_* и ref переходят в ссылки на кабинет ----------
+  // Допустимо только [A-Za-z0-9_-], не длиннее 64 знаков; прочие параметры адреса не передаём.
+  var SAFE = /^[A-Za-z0-9_-]{1,64}$/;
+  function landingParams() {
+    var found = {}, n = 0;
+    try {
+      new URLSearchParams(location.search).forEach(function (v, k) {
+        if ((/^utm_[a-z0-9_]{1,32}$/.test(k) || k === "ref") && SAFE.test(v) && n < 8) { found[k] = v; n++; }
+      });
+    } catch (e) { /* старый браузер — без меток */ }
+    if (n) keep("innily_utm", JSON.stringify(found));
+    else { try { found = JSON.parse(read("innily_utm") || "{}"); } catch (e) { found = {}; } }
+    return found;
+  }
+  var CAMPAIGN = landingParams();
+
+  // ссылки на кабинет (app.innily.com) открывают его на том же языке и с метками;
+  // пока кабинет не опубликован (APP_READY = false) — ведут к началу страницы
+  function appLinks() {
+    var qs = "?lang=" + lang;
+    Object.keys(CAMPAIGN).forEach(function (k) {
+      if (SAFE.test(CAMPAIGN[k])) qs += "&" + encodeURIComponent(k) + "=" + encodeURIComponent(CAMPAIGN[k]);
+    });
+    document.querySelectorAll("[data-app]").forEach(function (a) {
+      a.href = APP_READY ? "https://app.innily.com/" + a.getAttribute("data-app") + qs : "#top";
+    });
+  }
+  appLinks();
 
   // ---------- меню на телефоне ----------
   var burger = document.getElementById("burger");
@@ -63,19 +68,22 @@
   var img = document.getElementById("shotImg");
   var cap = document.getElementById("shotCap");
   var tabs = document.querySelectorAll(".tabs button");
+  var BASE = (img.getAttribute("src").match(/^(.*?)img\//) || [])[1] || "";   // "" на /, "../" на /uz/ и /en/
 
   function showShot(name, instant) {
     current = name;
     var i = SHOTS.indexOf(name);
     tabs.forEach(function (b) { b.setAttribute("aria-selected", String(b.dataset.shot === name)); });
-    cap.textContent = tr("s.c" + (i + 1));
-    var src = "img/" + name + ".webp";
+    cap.textContent = tr("s.c" + (i + 1)) || cap.textContent;
+    var src = BASE + "img/" + name + ".webp";
+    var set = BASE + "img/" + name + "-800.webp 800w, " + src + " 1680w";   // мобильная и полная картинка
     img.alt = cap.textContent;
     if (img.getAttribute("src") === src) return;
-    if (instant) { img.src = src; return; }
+    if (instant) { img.srcset = set; img.src = src; return; }
     img.style.opacity = "0";
     setTimeout(function () {
       img.onload = function () { img.style.opacity = "1"; };
+      img.srcset = set;   // srcset главнее src: меняем оба
       img.src = src;
     }, 180);
   }
@@ -88,7 +96,12 @@
     showShot(SHOTS[i]);
     tabs[i].focus();
   });
-  SHOTS.forEach(function (n) { var p = new Image(); p.src = "img/" + n + ".webp"; }); // заранее
+  SHOTS.forEach(function (n) {   // заранее — ту же версию, что выберет браузер
+    var p = new Image();
+    p.sizes = img.sizes;
+    p.srcset = BASE + "img/" + n + "-800.webp 800w, " + BASE + "img/" + n + ".webp 1680w";
+    p.src = BASE + "img/" + n + ".webp";
+  });
 
   // крупный просмотр
   var lb = document.getElementById("lightbox");
@@ -107,10 +120,10 @@
     if (!ME || !ME.loggedIn) return;
     document.querySelectorAll('[data-app="login"]').forEach(function (a) { a.remove(); });
     document.querySelectorAll('[data-app="register"]').forEach(function (a) {
-      if (a.closest(".hero__cta")) return;                         // кнопка первого экрана остаётся
+      if (a.closest(".hero__cta, .cm__side, .plan")) return;          // кнопки в блоках страницы остаются
       a.removeAttribute("data-app");
       a.href = "https://app.innily.com/account";
-      a.textContent = (lang === "en" ? "My account" : lang === "uz" ? "Kabinetim" : "Мой кабинет") + (ME.name ? " (" + ME.name + ")" : "");
+      a.textContent = tr("js.account") + (ME.name ? " (" + ME.name + ")" : "");
       a.removeAttribute("data-i18n");
     });
     if (ME.admin && !document.getElementById("adminLink")) {
@@ -118,7 +131,7 @@
       if (btn) {
         var adm = document.createElement("a");
         adm.id = "adminLink"; adm.className = "login-link hide-sm"; adm.href = "https://app.innily.com/admin";
-        adm.textContent = lang === "en" ? "Admin panel" : lang === "uz" ? "Admin-panel" : "Админ-панель";
+        adm.textContent = tr("js.admin");
         right.insertBefore(adm, btn);
       }
     }
@@ -146,17 +159,6 @@
   addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
-  // партнёры: бегущая строка — вторая копия списка для бесконечной ленты
-  var plist = document.getElementById("partnersList");
-  if (plist && !calm) {
-    Array.prototype.slice.call(plist.children).forEach(function (li) {
-      var c = li.cloneNode(true);
-      c.setAttribute("aria-hidden", "true");
-      c.querySelectorAll("img").forEach(function (im) { im.alt = ""; });
-      plist.appendChild(c);
-    });
-  }
-
   // счётчики цифр (от 0 до data-to, когда блок виден)
   function countUp(el) {
     var to = +el.getAttribute("data-to") || 0, t0 = null, dur = 1400;
@@ -174,8 +176,8 @@
   // появление при прокрутке: по очереди внутри одного ряда
   var groups = [
     [".grid .card", ""], [".offer__item", ""], [".faq details", ""], [".cm__item", ""],
-    [".viewer", "reveal--left"], [".phone", "reveal--right"], [".price", "reveal--zoom"], [".head", ""],
-    [".split > div", ""], [".reg-box", "reveal--zoom"], [".form", "reveal--right"], [".stat", ""]
+    [".viewer", "reveal--left"], [".phone", "reveal--right"], [".head", ""],
+    [".split > div", ""], [".plan", ""], [".tiers", "reveal--right"], [".fcat", ""], [".stat", ""]
   ];
   if ("IntersectionObserver" in window) {
     var io = new IntersectionObserver(function (entries) {
@@ -228,10 +230,4 @@
     setTimeout(function () { showLive(); setTimeout(showLive, 900); }, calm ? 0 : 1300);
     if (!calm) setInterval(showLive, 3200);
   }
-
-  // ---------- стартовый язык: ?lang=uz → сохранённый → язык браузера ----------
-  var q = (location.search.match(/[?&]lang=(ru|uz|en)/) || [])[1];
-  var saved = load("innlyra_lang");
-  var nav = (navigator.language || "ru").slice(0, 2).toLowerCase();
-  setLang(q || saved || (LANGS.indexOf(nav) >= 0 ? nav : "ru"), !!q);
 })();

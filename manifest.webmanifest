@@ -1,0 +1,23 @@
+{
+  "name": "INNILY",
+  "short_name": "INNILY",
+  "description": "INNILY — hotel management software",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#1a0b2e",
+  "theme_color": "#1a0b2e",
+  "icons": [
+    {
+      "src": "/img/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/logo.png",
+      "sizes": "240x240",
+      "type": "image/png"
+    }
+  ]
+}

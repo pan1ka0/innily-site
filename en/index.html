@@ -1,0 +1,820 @@
+<!doctype html>
+<!-- INNILY — © 2026 pan1ka0 (https://github.com/pan1ka0). Все права защищены. -->
+<!-- Это русская страница и ШАБЛОН для uz/ и en/: python build_site.py (см. шапку скрипта). Блоки build:head и build:lang пересоздаёт скрипт. -->
+<html lang="en">
+<head>
+<!--build:head-->
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://static.cloudflareinsights.com; style-src &#x27;self&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27; https://app.innily.com https://cloudflareinsights.com; media-src &#x27;self&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INNILY — hotel management software: room chart, payments, online booking</title>
+<meta name="description" content="Hotel software for Uzbekistan: room chart, guest registration, payments and balances, shifts and cash desk, online booking with Payme and Click. From 290,000 UZS a month.">
+<meta name="theme-color" content="#1a0b2e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#110a1f" media="(prefers-color-scheme: dark)">
+<script src="../js/theme.js"></script>
+<link rel="canonical" href="https://innily.com/en/">
+<link rel="alternate" hreflang="ru" href="https://innily.com/">
+<link rel="alternate" hreflang="uz" href="https://innily.com/uz/">
+<link rel="alternate" hreflang="en" href="https://innily.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://innily.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INNILY">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="uz_UZ">
+<meta property="og:title" content="INNILY — hotel management software: room chart, payments, online booking">
+<meta property="og:description" content="Room chart, payments, shifts and reports, plus booking and online payment on your hotel&#x27;s website. The director sees everything in Telegram and the browser. From 290,000 UZS per month.">
+<meta property="og:url" content="https://innily.com/en/">
+<meta property="og:image" content="https://innily.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="492">
+<meta property="og:image:alt" content="Room chart in INNILY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="INNILY — hotel management software: room chart, payments, online booking">
+<meta name="twitter:description" content="Room chart, payments, shifts and reports, plus booking and online payment on your hotel&#x27;s website. The director sees everything in Telegram and the browser. From 290,000 UZS per month.">
+<meta name="twitter:image" content="https://innily.com/img/og.jpg">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://innily.com/#org",
+      "name": "INNILY",
+      "url": "https://innily.com/",
+      "logo": "https://innily.com/img/logo.png",
+      "email": "support@innily.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@innily.com",
+        "availableLanguage": [
+          "ru",
+          "uz",
+          "en"
+        ],
+        "telephone": "+998909851216"
+      },
+      "telephone": "+998909851216"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://innily.com/en/#app",
+      "name": "INNILY",
+      "url": "https://innily.com/en/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "description": "Hotel software for Uzbekistan: room chart, guest registration, payments and balances, shifts and cash desk, online booking with Payme and Click. From 290,000 UZS a month.",
+      "inLanguage": "en",
+      "image": "https://innily.com/img/og.jpg",
+      "publisher": {
+        "@id": "https://innily.com/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "290000",
+        "priceCurrency": "UZS",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "290000",
+          "priceCurrency": "UZS",
+          "billingDuration": 1,
+          "unitCode": "MON"
+        },
+        "url": "https://innily.com/en/#pricing"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://innily.com/en/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a constant internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The program runs on your computer and the database is stored locally. Internet is needed for Telegram bots, Google Sheets, cloud features (the website widget, online payment, the browser dashboard), online booking requests and updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What computer do I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Any ordinary PC or laptop running Windows 10 or 11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does it support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Russian, Uzbek (Latin) and English. You can switch at any time in Settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the director keep an eye on things from home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: through the Telegram bot and the director's dashboard in Telegram, in the browser at app.innily.com (view-only), or in view-only mode on a home computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every employee logs in with their own password and sees only what their role allows. The database is backed up automatically every day, and the audit log cannot be altered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What stays on my computer and what goes to the cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The database with guests, passports and payments stays on your computer. The INNILY cloud is optional and is connected by the director. It receives prices, availability and restrictions by room type, plus numbers, dates and room numbers for the browser dashboard and the cleaning sheet — no guests' names, passports or phone numbers. A request from your website (the name and contacts the guest entered) is stored encrypted on the server until the program picks it up; for online payments we keep the amount and status, and card details never reach us. The phone front desk uses end-to-end encryption, so the server cannot read that data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Booking.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is no direct connection to Booking.com yet — we plan to add it. For now, requests from booking sites are read from the confirmation e-mails in your inbox, and reception confirms them with one click. You can also take your own bookings and prepayments on your hotel's website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I take bookings and prepayments on my hotel's website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The booking widget goes on your website with one line of code, and prepayment goes through Payme and Click. To accept payments your hotel needs a merchant agreement with Payme or Click. Reception confirms every request."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it hard to learn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The interface is simple, and we take care of installation and staff training."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A subscription starts at 290,000 UZS per month for a hotel with up to 10 rooms, with a surcharge per additional room (see the table under Pricing). A year is billed as 10 months. The exact figure is in the calculator in your account."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://innily.com/en/#video",
+      "name": "INNILY in 70 seconds",
+      "description": "A quick tour: room chart, check-in, payments and reports.",
+      "thumbnailUrl": "https://innily.com/video/poster-en.jpg",
+      "contentUrl": "https://innily.com/video/innily-demo-en.mp4",
+      "uploadDate": "2026-12-03",
+      "duration": "PT1M10S",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://innily.com/#org"
+      }
+    }
+  ]
+}
+</script>
+<!--/build:head-->
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="brand" href="#top" aria-label="INNILY">
+      <img src="../img/logo_96.png" alt="" width="40" height="40">
+      <span class="brand__name">INNILY</span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu" data-i18n-aria="a.menu">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#screens" data-i18n="nav.screens">Screenshots</a>
+      <a href="#security" data-i18n="nav.security">Security</a>
+      <a href="#online" data-i18n="nav.online">Online booking</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a class="show-sm" href="https://app.innily.com/register" data-app="register" data-i18n="cta.register">Sign up</a>
+      <a class="show-sm" href="https://app.innily.com/login" data-app="login" data-i18n="cta.login">Log in</a>
+    </nav>
+    <div class="top__right">
+<!--build:lang-->
+      <div class="lang" role="group" aria-label="Language">
+        <a href="../" hreflang="ru" lang="ru" data-lang="ru">RU</a>
+        <a href="../uz/" hreflang="uz" lang="uz" data-lang="uz">UZ</a>
+        <a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">EN</a>
+      </div>
+<!--/build:lang-->
+      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark theme" data-i18n-aria="a.theme">
+        <svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="login-link hide-sm" href="https://app.innily.com/login" data-app="login" data-i18n="cta.login">Log in</a>
+      <a class="btn btn--primary btn--sm hide-sm" href="https://app.innily.com/register" data-app="register" data-i18n="cta.register">Sign up</a>
+      <button class="burger" type="button" id="burger" aria-label="Menu" data-i18n-aria="a.menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== Первый экран ===== -->
+<section class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="blob blob--1" aria-hidden="true"></div>
+  <div class="blob blob--2" aria-hidden="true"></div>
+  <div class="blob blob--3" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="pill" data-i18n="hero.badge">Software for hotels</p>
+      <h1 data-i18n="hero.title">Your whole hotel in one program</h1>
+      <p class="hero__lead" data-i18n="hero.lead">Room chart, guest registration, per-night payments and balances, shifts, cash desk and reports. Booking and online payment on your hotel's website. The director sees everything in Telegram and in the browser — even from home.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://app.innily.com/register" data-app="register" data-i18n="hero.cta1">Free demo</a>
+        <a class="btn btn--ghost" href="#pricing" data-i18n="hero.cta2">Pricing</a>
+        <!--conv:hero-tg--><a class="btn cv-tg cv-tg--hero" href="https://t.me/+998909851216" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg><span>Message us on Telegram</span></a><!--/conv:hero-tg-->
+      </div>
+      <ul class="hero__points">
+        <li data-i18n="hero.p1">Guest data stays on your computer; the cloud is optional</li>
+        <li data-i18n="hero.p2">Russian, Uzbek and English</li>
+        <li data-i18n="hero.p3">Free updates</li>
+      </ul>
+    </div>
+    <figure class="hero__shot">
+      <div class="window" id="heroWindow">
+        <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>INNILY</span></div>
+        <img src="../img/chess_timeline.webp" srcset="../img/chess_timeline-800.webp 800w, ../img/chess_timeline.webp 1680w" sizes="(max-width: 900px) 100vw, 58vw" width="1680" height="960" alt="Room chart in INNILY" data-i18n-alt="alt.timeline">
+      </div>
+      <!-- «живые» события поверх скриншота (тексты — в i18n.json, live.1…live.6) -->
+      <div class="live live--a" aria-hidden="true"><span class="live__dot"></span><span class="live__text"></span></div>
+      <div class="live live--b" aria-hidden="true"><span class="live__dot"></span><span class="live__text"></span></div>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== Цифры ===== -->
+<section class="stats" aria-label="INNILY in numbers" data-i18n-aria="a.stats">
+  <div class="wrap stats__in">
+    <div class="stat"><b><span class="count" data-to="3">3</span></b><span data-i18n="st.1">interface languages</span></div>
+    <div class="stat"><b><span class="count" data-to="7">7</span></b><span data-i18n="st.2">payment types, including online Payme and Click</span></div>
+    <div class="stat"><b><span class="count" data-to="3">3</span> PDF</b><span data-i18n="st.3">reports when a shift is closed</span></div>
+    <div class="stat"><b data-i18n="pr.num">290,000</b><span data-i18n="st.4">UZS per month — starting price, everything included</span></div>
+  </div>
+</section>
+
+<!--conv:video--><section class="section section--tint cv-video" id="video">
+  <div class="wrap wrap--narrow">
+    <div class="head head--center">
+      <p class="eyebrow">Video</p>
+      <h2>INNILY in 70 seconds</h2>
+      <p class="head__sub">A quick tour: room chart, check-in, payments and reports.</p>
+    </div>
+    <div class="cv-video__box cv-video__box--file">
+      <video controls preload="none" playsinline width="1280" height="720" poster="../video/poster-en.jpg" title="INNILY video" aria-label="INNILY video"><source src="../video/innily-demo-en.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</section><!--/conv:video-->
+
+<!-- ===== Возможности ===== -->
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="nav.features">Features</p>
+      <h2 data-i18n="f.title">Everything the front desk and the director need</h2>
+      <p class="head__sub" data-i18n="f.sub">Every feature is built around real hotel workflows.</p>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc1.t">Front desk and stays</h3>
+    <div class="grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">▦</div>
+        <h3 data-i18n="f1.t">Room chart</h3>
+        <p data-i18n="f1.d">All rooms and dates on one screen: in-house guests, bookings, cleanings and debts. Two views — timeline and grid — with zoom; double-click opens the guest card.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">👤</div>
+        <h3 data-i18n="f2.t">Registration &amp; guest database</h3>
+        <p data-i18n="f2.d">Passport details, several guests per room, early check-in and late check-out. A guest database by passport with the full history of stays and payments.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💳</div>
+        <h3 data-i18n="f3.t">Per-night payments &amp; balances</h3>
+        <p data-i18n="f3.d">Check-out at 12:00 — nights and unpaid balances are calculated automatically. The per-night table shows what is paid and what isn't. Cash, Uzcard, Humo, Click, Visa, bank transfer, Payme.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🔐</div>
+        <h3 data-i18n="f4.t">Shifts &amp; cash desk</h3>
+        <p data-i18n="f4.d">Close a shift in one click: hand the cash over to the next shift or record a cash collection, log expenses, and get ready PDF reports — Cash, Terminal and Mini Bar.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🥤</div>
+        <h3 data-i18n="f5.t">Mini bar, services &amp; receipts</h3>
+        <p data-i18n="f5.d">A service price list set by the director, mini bar stock per shift, and items charged to the room go straight onto the guest's bill. Receipts with your hotel's details — print or PDF.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🧹</div>
+        <h3 data-i18n="f14.t">Cleaning sheet</h3>
+        <p data-i18n="f14.d">A ready sheet every day: which rooms need a full clean and which a simple one. PDF or a Telegram mini app where housekeepers mark rooms as done from their phones.</p>
+      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc2.t">Rates, bookings and online</h3>
+    <div class="grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💲</div>
+        <h3 data-i18n="f13.t">Rates &amp; availability</h3>
+        <p data-i18n="f13.d">A rate calendar by room type and rate plan, minimum stay and stop-sell. Price hints based on occupancy (they never change prices on their own), out-of-service rooms for repairs, and meals in rate plans.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📨</div>
+        <h3 data-i18n="f6.t">Bookings &amp; requests</h3>
+        <p data-i18n="f6.d">Bookings with availability checks. Requests from your hotel's website, the Telegram bot and e-mails from booking sites — reception confirms each with one click.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">⭐</div>
+        <h3 data-i18n="f16.t">Guest reviews</h3>
+        <p data-i18n="f16.d">After check-out, the Telegram bot asks guests who booked through it for a rating. A good rating leads to Google Maps or Booking.com; a poor one goes to the director, not to the internet.</p>
+      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc3.t">Director and analytics</h3>
+    <div class="grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📱</div>
+        <h3 data-i18n="f7.t">The director on Telegram</h3>
+        <p data-i18n="f7.d">The bot sends every payment, shift totals and PDF reports, and occupancy on command. A director's dashboard inside Telegram shows the room chart, guests and finances right on your phone.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖥</div>
+        <h3 data-i18n="f17.t">Browser dashboard</h3>
+        <p data-i18n="f17.d">At app.innily.com: occupancy, room chart, reports, finances and the cleaning sheet — view-only, with two-factor sign-in. Guests' names, passports and phone numbers are not shown there.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🏨</div>
+        <h3 data-i18n="f22.t">Several hotels</h3>
+        <p data-i18n="f22.d">A hotel group in one account: an overview of all properties and switching between them in the director's dashboard.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📲</div>
+        <h3 data-i18n="f18.t">Front desk on your phone</h3>
+        <p data-i18n="f18.d">Take a payment, check a guest out or mark a room as cleaned from your phone in Telegram. PIN sign-in, with end-to-end encryption between the phone and the program.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📊</div>
+        <h3 data-i18n="f8.t">Finance &amp; analytics</h3>
+        <p data-i18n="f8.d">Revenue, occupancy, ADR and RevPAR, booking sources, a 90-day occupancy forecast. A company report with a ready Excel invoice; export to Excel and Google Sheets.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">✅</div>
+        <h3 data-i18n="f19.t">Director approvals</h3>
+        <p data-i18n="f19.d">When reception can't do something alone (cancelling someone else's payment, a discount over the limit), it sends a request — the director approves or rejects it with one tap in Telegram.</p>
+      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc4.t">Control and reliability</h3>
+    <div class="grid grid--2">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">👥</div>
+        <h3 data-i18n="f10.t">Roles &amp; audit log</h3>
+        <p data-i18n="f10.d">Administrator, Accounting and Director roles. Sensitive actions are for the director or need their approval. The audit log records every action and cannot be edited.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖧</div>
+        <h3 data-i18n="f20.t">Several computers</h3>
+        <p data-i18n="f20.d">One shared database for several computers on the same network: a main computer and connected ones. The connection is protected and pairing uses a one-time code.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🧾</div>
+        <h3 data-i18n="f21.t">Records &amp; data import</h3>
+        <p data-i18n="f21.d">E-mehmon helper: guest details for registration are copied in one click. Fiscal receipt tracking (marked manually, not issued automatically), export for 1C, and import of rooms, guests and bookings from Excel.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">⚙</div>
+        <h3 data-i18n="f11.t">Runs on autopilot, updates itself</h3>
+        <p data-i18n="f11.d">Automatic check-out for guests who stay past check-out time (never for guests with unpaid balances), cleanings close themselves, and the database is backed up every day. New versions install with one click, with digital signature verification.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Скриншоты ===== -->
+<section class="section section--tint" id="screens">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="nav.screens">Screenshots</p>
+      <h2 data-i18n="s.title">See it in action</h2>
+      <p class="head__sub" data-i18n="s.sub">Real screenshots of the program. Guests and amounts are fictional.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Screenshots" data-i18n-aria="a.shots">
+      <button type="button" role="tab" aria-selected="true" data-shot="dashboard" data-i18n="s.t1">Dashboard</button>
+      <button type="button" role="tab" aria-selected="false" data-shot="chess_timeline" data-i18n="s.t2">Room chart: timeline</button>
+      <button type="button" role="tab" aria-selected="false" data-shot="chess_cells" data-i18n="s.t3">Room chart: grid</button>
+      <button type="button" role="tab" aria-selected="false" data-shot="card" data-i18n="s.t4">Guest card</button>
+      <button type="button" role="tab" aria-selected="false" data-shot="finance" data-i18n="s.t5">Finance</button>
+      <button type="button" role="tab" aria-selected="false" data-shot="reports" data-i18n="s.t6">Reports</button>
+    </div>
+    <figure class="viewer">
+      <button type="button" class="window window--btn" id="shotOpen" aria-label="Open full size" data-i18n-aria="a.shot_open">
+        <span class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>INNILY</span></span>
+        <img id="shotImg" src="../img/dashboard.webp" srcset="../img/dashboard-800.webp 800w, ../img/dashboard.webp 1680w" sizes="(max-width: 900px) 100vw, 1200px" width="1680" height="960" alt="Dashboard: today&#x27;s arrivals and departures, free rooms, cleanings, occupancy and debtors." data-i18n-alt="s.c1" loading="lazy">
+      </button>
+      <figcaption id="shotCap" data-i18n="s.c1">Dashboard: today's arrivals and departures, free rooms, cleanings, occupancy and debtors.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== Директор в Telegram ===== -->
+<section class="section" id="director">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow" data-i18n="d.eyebrow">For the director</p>
+      <h2 data-i18n="d.title">Stay in control — even from home</h2>
+      <ul class="checks">
+        <li data-i18n="d.l1">Every payment as a message: who paid, room, amount, whose shift.</li>
+        <li data-i18n="d.l2">Occupancy posted to the hotel's group chat — on command or via a button on the dashboard.</li>
+        <li data-i18n="d.l3">Three PDF reports to your channel when a shift closes.</li>
+        <li data-i18n="d.l4">A director's dashboard in Telegram: room chart, guests, finances, audit log.</li>
+        <li data-i18n="d.l6">A browser dashboard at app.innily.com: occupancy, reports, finances — view-only, without guests' personal data.</li>
+        <li data-i18n="d.l5">Only the director can change a payment amount; staff can cancel only their own payments from the current shift. Always with a reason and an audit log entry.</li>
+      </ul>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="phone__head"><img src="../img/logo_96.png" alt="" width="34" height="34"><div><b>INNILY</b><small data-i18n="d.bot">director's bot</small></div></div>
+      <div class="phone__body">
+        <div class="msg">
+          <b data-i18n="d.m1a">💰 Payment 600,000</b>
+          <span data-i18n="d.m1b">👤 Paid by: Smith John</span>
+          <span data-i18n="d.m1c">🛏 Room: 102</span>
+          <span data-i18n="d.m1d">💳 Method: Cash</span>
+          <span data-i18n="d.m1e">🧑‍💼 Shift: day</span>
+          <time>14:05</time>
+        </div>
+        <div class="msg">
+          <b data-i18n="d.m2a">📊 Today's occupancy</b>
+          <span data-i18n="d.m2b">Occupied: 8 of 14 · Booked: 2 · Free: 4</span>
+          <time>12:30</time>
+        </div>
+        <div class="msg msg--file">
+          <span class="file">PDF</span>
+          <span><b data-i18n="d.m3a">Cash report</b><small data-i18n="d.m3b">Closed shift totals</small></span>
+          <time>20:01</time>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Безопасность и данные (trust) ===== -->
+<section class="section section--tint" id="security">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="tr.sec.eyebrow">Security and data</p>
+      <h2 data-i18n="tr.sec.title">Your guests’ data stays with you</h2>
+      <p class="head__sub" data-i18n="tr.sec.sub">The program runs on the hotel’s own computer. The cloud is optional, and only what a feature you turned on really needs is sent to it.</p>
+    </div>
+    <div class="tr-panels">
+      <div class="tr-panel tr-panel--local">
+        <h3 data-i18n="tr.sec.l.t">On your computer</h3>
+        <ul class="checks">
+          <li data-i18n="tr.sec.l1">The guest database, passport details, payments and the action log are stored on the hotel’s computer.</li>
+          <li data-i18n="tr.sec.l2">Connecting the cloud is not required: without it the program works even without internet.</li>
+          <li data-i18n="tr.sec.l3">A backup of the database is made automatically every day.</li>
+        </ul>
+      </div>
+      <div class="tr-panel tr-panel--cloud">
+        <h3 data-i18n="tr.sec.r.t">In the INNILY cloud — only if you choose</h3>
+        <ul class="checks">
+          <li data-i18n="tr.sec.r1">Prices, availability and restrictions by room type.</li>
+          <li data-i18n="tr.sec.r2">For the browser dashboard and the cleaning sheet — numbers, dates and room numbers, without guests’ names, passports or phone numbers.</li>
+          <li data-i18n="tr.sec.r3">A booking request from your website (what the guest typed in) is kept encrypted on the server until the program picks it up.</li>
+          <li data-i18n="tr.sec.r4">Online payment — only the amount and status; card details never reach us.</li>
+          <li data-i18n="tr.sec.r5">Reception from a phone — end-to-end encrypted: the server cannot read that data.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid tr-grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🔑</div>
+        <h3 data-i18n="tr.sec.c1.t">Roles and permissions</h3>
+        <p data-i18n="tr.sec.c1.d">Administrator, Accountant, Director: everyone sees and does only their own part. Passport data needs a separate permission.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📜</div>
+        <h3 data-i18n="tr.sec.c2.t">An action log that cannot be edited</h3>
+        <p data-i18n="tr.sec.c2.d">Every action is recorded with the employee’s name. Entries cannot be edited or deleted — not even by the director.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💾</div>
+        <h3 data-i18n="tr.sec.c3.t">Daily backups</h3>
+        <p data-i18n="tr.sec.c3.d">The database is copied automatically, and a separate copy is made before every program update.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📱</div>
+        <h3 data-i18n="tr.sec.c4.t">Two-factor protection</h3>
+        <p data-i18n="tr.sec.c4.d">Signing in to the browser dashboard is protected by a one-time code from an authenticator app.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🔒</div>
+        <h3 data-i18n="tr.sec.c5.t">Encryption between computers</h3>
+        <p data-i18n="tr.sec.c5.d">Computers on one network connect over a protected channel (TLS). A new computer is added with a one-time code, and the director can disconnect it.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">✍</div>
+        <h3 data-i18n="tr.sec.c6.t">Signed licence and updates</h3>
+        <p data-i18n="tr.sec.c6.d">The licence is tied to the computer and digitally signed. An update is installed only after its signature is verified.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💳</div>
+        <h3 data-i18n="tr.sec.c7.t">Card numbers are masked</h3>
+        <p data-i18n="tr.sec.c7.d">If a card number ends up in a request or an email, the program replaces it with “**** 1234” before saving.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">✅</div>
+        <h3 data-i18n="tr.sec.c8.t">Sensitive actions need the director’s approval</h3>
+        <p data-i18n="tr.sec.c8.d">Cancelling someone else’s payment or a discount above the limit: the employee sends a request and the director answers with one button in Telegram.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Онлайн-бронирование и оплата ===== -->
+<section class="section section--tint" id="online">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="cm.eyebrow">Online booking and payment</p>
+      <h2 data-i18n="cm.title">Take bookings and prepayments on your hotel's website</h2>
+      <p class="head__sub" data-i18n="cm.sub">Guests book directly — no commission to booking sites. Prices and availability come straight from the program, so your own website never overbooks.</p>
+    </div>
+    <div class="cm">
+      <div class="cm__list">
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Live</span><b data-i18n="cm1.t">🛏 Booking widget for your website</b><p data-i18n="cm1.d">Paste one line of code into your hotel's website: guests pick dates and a room type, see the price and availability, and send a request. Reception confirms it, and the guest gets an e-mail and a status page.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Live</span><b data-i18n="cm2.t">💳 Online prepayment with Payme and Click</b><p data-i18n="cm2.d">After confirmation the guest pays by card: the first night, a percentage or the full amount — your hotel decides. The payment lands on the guest's bill by itself at registration.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Live</span><b data-i18n="cm3.t">📅 Rates &amp; availability calendar</b><p data-i18n="cm3.d">Prices by room type and rate plan, minimum stay and stop-sell by day. The program sends prices and availability to the INNILY cloud on its own.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Live</span><b data-i18n="cm4.t">🧾 All requests in one list</b><p data-i18n="cm4.d">Requests from your website, the Telegram bot and booking sites' e-mails — in the Requests section. Confirm or decline, and the guest gets an answer.</p></div>
+      </div>
+      <div class="cm__side">
+        <p class="cm__label"><span class="soon" data-i18n="cm.soon">Planned</span> <span data-i18n="cm.ota">Direct connection to booking sites</span></p>
+        <div class="otas">
+          <span>Booking.com</span><span>Airbnb</span><span>Expedia</span><span>Agoda</span><span>Trip.com</span>
+          <span>Ostrovok</span><span data-i18n="cm.yandex">Yandex Travel</span><span>Google Hotel Ads</span><span>Vrbo</span><span>Hostelworld</span>
+        </div>
+        <p class="cm__note" data-i18n="cm.note">The core of our own channel manager is built and is being tested with a sandbox connection. There is no direct connection to Booking.com or other sites yet — it will arrive as each platform grants us official access. Sign up and you'll be the first to know when it launches.</p>
+        <a class="btn btn--primary btn--wide" href="https://app.innily.com/register" data-app="register" data-i18n="cm.btn">Sign up</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Для сетей и больших гостиниц (trust) ===== -->
+<section class="section" id="chains">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="tr.ent.eyebrow">For chains and large hotels</p>
+      <h2 data-i18n="tr.ent.title">Grows with your business</h2>
+      <p class="head__sub" data-i18n="tr.ent.sub">Several hotels, several computers, dozens of rooms — without changing software.</p>
+    </div>
+    <div class="grid tr-grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🏨</div>
+        <h3 data-i18n="tr.ent.c1.t">Several hotels under one director</h3>
+        <p data-i18n="tr.ent.c1.d">A chain in one account: an overview of all hotels and switching between them in the director’s dashboard. A licence per hotel, based on its room count.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖧</div>
+        <h3 data-i18n="tr.ent.c2.t">Several computers on one network</h3>
+        <p data-i18n="tr.ent.c2.d">Reception, accounting and the director work in one database. One main computer, the others connect over the network — only the main computer needs an activation key.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📋</div>
+        <h3 data-i18n="tr.ent.c3.t">Reports for large hotels</h3>
+        <p data-i18n="tr.ent.c3.d">Shift reports include the rooms that had activity during the shift, in bands of 16, so the sheets stay readable in a large hotel.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💲</div>
+        <h3 data-i18n="tr.ent.c4.t">Price and availability calendar</h3>
+        <p data-i18n="tr.ent.c4.d">Prices by room type and rate plan, minimum stay, stop-sell. This is the groundwork for connecting to booking sites; a direct connection does not exist yet.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🛏</div>
+        <h3 data-i18n="tr.ent.c5.t">Booking on your hotel’s website</h3>
+        <p data-i18n="tr.ent.c5.d">The widget goes onto your site with one line of code. Prices and availability come from the program, requests reach reception, prepayment goes through Payme and Click.</p>
+      </article>
+      <article class="card tr-card-cta">
+        <a class="btn btn--primary" href="#lead" data-i18n="tr.ent.cta1">Discuss a setup</a>
+        <a class="btn btn--outline" href="#pricing" data-i18n="tr.ent.cta2">How pricing works for 61+ rooms</a>
+        <p class="tr-cta__note" data-i18n="tr.ent.note">From the 61st room the surcharge drops to 11,000 UZS per room per month.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Тарифы ===== -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="nav.pricing">Pricing</p>
+      <h2 data-i18n="pr.title">Simple pricing based on the number of rooms</h2>
+      <p class="head__sub" data-i18n="pr.sub">All features, updates and support are included in the price. You pay only for rooms.</p>
+    </div>
+    <div class="pricing">
+      <div class="plan">
+        <p class="plan__label" data-i18n="pr.from">Starting at</p>
+        <p class="plan__price"><b data-i18n="pr.num">290,000</b> <span data-i18n="pr.cur">UZS per month</span></p>
+        <p class="plan__rooms" data-i18n="pr.rooms">up to 10 rooms included</p>
+        <ul class="plan__list">
+          <li data-i18n="pr.b1">All features of the program</li>
+          <li data-i18n="pr.b2">Updates and support at no extra cost</li>
+          <li data-i18n="pr.b3">Pay for 10 months, get 12: 2 months free</li>
+        </ul>
+        <a class="btn btn--primary btn--wide" href="https://app.innily.com/register" data-app="register" data-i18n="pr.btn">Calculate for my hotel</a>
+        <p class="plan__note" data-i18n="pr.note">The exact figure is in the subscription calculator in your account after you sign up.</p>
+      </div>
+      <div class="tiers">
+        <table>
+          <caption data-i18n="pr.tcap">Subscription price per month</caption>
+          <thead><tr><th scope="col" data-i18n="pr.th1">Rooms in the hotel</th><th scope="col" data-i18n="pr.th2">Price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="pr.r1">up to 10</th><td data-i18n="pr.p1">290,000 UZS</td></tr>
+            <tr><th scope="row" data-i18n="pr.r2">rooms 11 to 30</th><td data-i18n="pr.p2">+22,000 UZS per room</td></tr>
+            <tr><th scope="row" data-i18n="pr.r3">rooms 31 to 60</th><td data-i18n="pr.p3">+16,000 UZS per room</td></tr>
+            <tr><th scope="row" data-i18n="pr.r4">61 and more</th><td data-i18n="pr.p4">+11,000 UZS per room</td></tr>
+          </tbody>
+        </table>
+        <p class="tiers__ex" data-i18n="pr.ex">Example: 20 rooms — 510,000 UZS per month; 5,100,000 UZS per year.</p>
+      </div>
+    </div>
+
+    <!-- === conv: калькулятор (показывается скриптом js/conv.js; без JS остаётся таблица выше) === -->
+    <div class="cv-calc" id="cvCalc" data-max="300" hidden>
+      <h3 data-i18n="cv.calc.title">Calculator: what it costs for your hotel</h3>
+      <div class="cv-calc__in">
+        <label for="cvRooms" data-i18n="cv.calc.rooms">Number of rooms</label>
+        <div class="cv-calc__row">
+          <input type="range" id="cvRange" min="1" max="300" value="20" aria-label="Number of rooms" data-i18n-aria="cv.calc.rooms">
+          <input type="number" id="cvRooms" min="1" max="300" value="20" inputmode="numeric">
+        </div>
+      </div>
+      <div class="cv-calc__out" aria-live="polite">
+        <div class="cv-calc__box"><span data-i18n="cv.calc.m">Per month</span><b><span id="cvMonth">510&nbsp;000</span> <span data-i18n="cv.calc.cur">UZS</span></b><small><span id="cvRoom">25&nbsp;500</span> <span data-i18n="cv.calc.cur">UZS</span> <span data-i18n="cv.calc.room">per room per month</span></small></div>
+        <div class="cv-calc__box cv-calc__box--main"><span data-i18n="cv.calc.y">Per year (10 months billed)</span><b><span id="cvYear">5&nbsp;100&nbsp;000</span> <span data-i18n="cv.calc.cur">UZS</span></b><small><span data-i18n="cv.calc.save">Saving with yearly billing</span>: <span id="cvSave">1&nbsp;020&nbsp;000</span> <span data-i18n="cv.calc.cur">UZS</span></small></div>
+      </div>
+      <p class="cv-calc__note" data-i18n="cv.calc.note">The estimate is indicative and matches the calculator in your account. Billing in UZS.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Как начать (trust) ===== -->
+<section class="section section--tint" id="start">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="tr.st.eyebrow">How to start</p>
+      <h2 data-i18n="tr.st.title">From request to running — in a few steps</h2>
+    </div>
+    <ol class="tr-steps">
+      <li class="tr-step"><b data-i18n="tr.st.s1.t">Sign-up and demo</b><span data-i18n="tr.st.s1.d">Register in the account area and see the program — the demo is free.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s2.t">Installation and activation key</b><span data-i18n="tr.st.s2.d">We install the program on the reception computer and enter the key — a 7-day trial, then a subscription.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s3.t">Moving data from Excel</b><span data-i18n="tr.st.s3.d">Rooms, guest history and future bookings are loaded from your file — with a check before the import.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s4.t">Rooms, prices and staff</b><span data-i18n="tr.st.s4.d">We set up rooms and types, the price calendar, staff accounts and roles.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s5.t">Training and support</b><span data-i18n="tr.st.s5.d">We train your staff; after that — support by email at support@innily.com.</span></li>
+    </ol>
+    <div class="tr-cta">
+      <a class="btn btn--primary" href="https://app.innily.com/register" data-app="register" data-i18n="tr.st.cta1">Free demo</a>
+      <a class="btn btn--outline" href="#lead" data-i18n="tr.st.cta2">Send a request</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Что вы получаете ===== -->
+<section class="section section--dark" id="offer">
+  <div class="wrap">
+    <div class="head head--light">
+      <p class="eyebrow" data-i18n="nav.offer">What you get</p>
+      <h2 data-i18n="o.title">Not just software — we're here to help</h2>
+    </div>
+    <div class="offer">
+      <div class="offer__item"><span class="num">01</span><h3 data-i18n="o1.t">Free demo</h3><p data-i18n="o1.d">We'll show you the program before you buy and answer all your questions.</p></div>
+      <div class="offer__item"><span class="num">02</span><h3 data-i18n="o2.t">Installation &amp; training</h3><p data-i18n="o2.d">We install it at reception, set up your rooms and train your staff.</p></div>
+      <div class="offer__item"><span class="num">03</span><h3 data-i18n="o3.t">Free updates</h3><p data-i18n="o3.d">New features arrive automatically at no extra cost.</p></div>
+      <div class="offer__item"><span class="num">04</span><h3 data-i18n="o4.t">Support</h3><p data-i18n="o4.d">We answer by e-mail at support@innily.com and in requests inside your account.</p></div>
+    </div>
+    <p class="extra"><span class="extra__tag" data-i18n="x.tag">Also</span> <span data-i18n="x.text">Building and updating a website for your hotel — for an extra fee.</span></p>
+  </div>
+</section>
+
+<!--build:trust-clients-->
+<section class="section section--tint" id="clients">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Partners</p>
+      <h2>Trusted by</h2>
+    </div>
+    <ul class="tr-logos">
+      <li><img src="../img/partners/temurkhan.webp" alt="Hotel Temurkhan" loading="lazy" height="48"></li>
+      <li><img src="../img/partners/enjoytour.webp" alt="Enjoy Tour" loading="lazy" height="48"></li>
+      <li><img src="../img/partners/savdex.svg" alt="SavdEx" loading="lazy" height="48"></li>
+      <li><img src="../img/partners/codexlab.webp" alt="Codex" loading="lazy" height="48"></li>
+      <li><img src="../img/partners/ilmora.webp" alt="Ilmora" loading="lazy" height="48"></li>
+    </ul>
+  </div>
+</section>
+<!--/build:trust-clients-->
+
+<!-- ===== Заявка (форма -> app.innily.com/lead; js/conv.js) ===== -->
+<section class="section section--tint" id="lead">
+  <div class="wrap wrap--narrow">
+    <div class="head head--center">
+      <p class="eyebrow" data-i18n="cv.lead.eyebrow">Request</p>
+      <h2 data-i18n="cv.lead.title">Leave a request — we will show you the program</h2>
+      <p class="head__sub" data-i18n="cv.lead.sub">Leave your contacts — we will get in touch, show INNILY using your hotel as an example and answer your questions. Free, no obligations.</p>
+    </div>
+    <div class="cv-lead" id="cvLead" hidden>
+      <form id="cvForm" novalidate>
+        <div class="cv-grid">
+          <div class="cv-field"><label for="cvName" data-i18n="cv.f.name">Your name</label><input id="cvName" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+          <div class="cv-field"><label for="cvPhone" data-i18n="cv.f.phone">Phone</label><input id="cvPhone" name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="+998" required></div>
+          <div class="cv-field"><label for="cvHotel" data-i18n="cv.f.hotel">Hotel (optional)</label><input id="cvHotel" name="hotel" type="text" maxlength="100" autocomplete="organization"></div>
+          <div class="cv-field"><label for="cvCity" data-i18n="cv.f.city">City (optional)</label><input id="cvCity" name="city" type="text" maxlength="60" autocomplete="address-level2"></div>
+          <div class="cv-field"><label for="cvRoomsN" data-i18n="cv.f.rooms">Rooms (optional)</label><input id="cvRoomsN" name="rooms" type="text" inputmode="numeric" maxlength="6"></div>
+        </div>
+        <div class="cv-trap" aria-hidden="true"><label>Website <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <label class="cv-consent"><input type="checkbox" id="cvConsent" name="consent" value="yes" required>
+          <span><span data-i18n="cv.f.consent1">I consent to the processing of my personal data in accordance with the</span> <a href="https://innily.com/privacy" target="_blank" rel="noopener" data-i18n="cv.f.consent2">Privacy Policy</a><span data-i18n="cv.f.consent3"> so that INNILY can contact me about the software</span></span></label>
+        <p class="cv-msg" id="cvMsg" role="status" aria-live="polite"></p>
+        <button class="btn btn--primary" type="submit" id="cvSend" data-i18n="cv.f.send">Send request</button>
+      </form>
+    </div>
+    <noscript><p class="cv-nojs"><span data-i18n="cv.lead.nojs">The form needs JavaScript. Write to us:</span> <a href="mailto:support@innily.com">support@innily.com</a></p></noscript>
+    <!--conv:contact--><div class="cv-contact"><p>Or contact us directly</p><div><a class="btn cv-tg " href="https://t.me/+998909851216" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg><span>Message us on Telegram</span></a><a class="cv-phone" href="tel:+998909851216">+998 90 985 12 16</a></div></div><!--/conv:contact-->
+  </div>
+</section>
+
+<!-- ===== Вопросы ===== -->
+<section class="section" id="faq">
+  <div class="wrap wrap--narrow">
+    <div class="head">
+      <p class="eyebrow" data-i18n="nav.faq">FAQ</p>
+      <h2 data-i18n="q.title">Frequently asked questions</h2>
+    </div>
+    <div class="faq">
+      <details><summary data-i18n="q1.q">Do I need a constant internet connection?</summary><p data-i18n="q1.a">No. The program runs on your computer and the database is stored locally. Internet is needed for Telegram bots, Google Sheets, cloud features (the website widget, online payment, the browser dashboard), online booking requests and updates.</p></details>
+      <details><summary data-i18n="q2.q">What computer do I need?</summary><p data-i18n="q2.a">Any ordinary PC or laptop running Windows 10 or 11.</p></details>
+      <details><summary data-i18n="q3.q">Which languages does it support?</summary><p data-i18n="q3.a">Russian, Uzbek (Latin) and English. You can switch at any time in Settings.</p></details>
+      <details><summary data-i18n="q4.q">Can the director keep an eye on things from home?</summary><p data-i18n="q4.a">Yes: through the Telegram bot and the director's dashboard in Telegram, in the browser at app.innily.com (view-only), or in view-only mode on a home computer.</p></details>
+      <details><summary data-i18n="q5.q">Is my data safe?</summary><p data-i18n="q5.a">Every employee logs in with their own password and sees only what their role allows. The database is backed up automatically every day, and the audit log cannot be altered.</p></details>
+      <details><summary data-i18n="q9.q">What stays on my computer and what goes to the cloud?</summary><p data-i18n="q9.a">The database with guests, passports and payments stays on your computer. The INNILY cloud is optional and is connected by the director. It receives prices, availability and restrictions by room type, plus numbers, dates and room numbers for the browser dashboard and the cleaning sheet — no guests' names, passports or phone numbers. A request from your website (the name and contacts the guest entered) is stored encrypted on the server until the program picks it up; for online payments we keep the amount and status, and card details never reach us. The phone front desk uses end-to-end encryption, so the server cannot read that data.</p></details>
+      <details><summary data-i18n="q6.q">Does it work with Booking.com?</summary><p data-i18n="q6.a">There is no direct connection to Booking.com yet — we plan to add it. For now, requests from booking sites are read from the confirmation e-mails in your inbox, and reception confirms them with one click. You can also take your own bookings and prepayments on your hotel's website.</p></details>
+      <details><summary data-i18n="q10.q">Can I take bookings and prepayments on my hotel's website?</summary><p data-i18n="q10.a">Yes. The booking widget goes on your website with one line of code, and prepayment goes through Payme and Click. To accept payments your hotel needs a merchant agreement with Payme or Click. Reception confirms every request.</p></details>
+      <details><summary data-i18n="q7.q">Is it hard to learn?</summary><p data-i18n="q7.a">No. The interface is simple, and we take care of installation and staff training.</p></details>
+      <details><summary data-i18n="q8.q">How much does it cost?</summary><p data-i18n="q8.a">A subscription starts at 290,000 UZS per month for a hotel with up to 10 rooms, with a surcharge per additional room (see the table under Pricing). A year is billed as 10 months. The exact figure is in the calculator in your account.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="brand brand--foot"><img src="../img/logo_96.png" alt="" width="32" height="32"><span class="brand__name">INNILY</span></div>
+    <p>© 2026 <a href="https://github.com/pan1ka0" target="_blank" rel="noopener">pan1ka0</a>. <span data-i18n="foot.rights">All rights reserved.</span></p>
+    <p><a href="mailto:support@innily.com">support@innily.com</a><!--conv:foot--> · <a href="tel:+998909851216">+998 90 985 12 16</a><!--/conv:foot--></p>
+    <!--build:legal-links--><!--/build:legal-links-->
+    <!--build:useful-->
+    <nav class="foot__useful" aria-label="Useful"><p class="foot__h">Useful</p><ul><li><a href="/en/hotel-management-software/">Hotel management software</a></li><li><a href="/en/hotel-room-chart/">Hotel room chart</a></li><li><a href="/en/e-mehmon-guest-registration/">E-mehmon: foreign guests</a></li><li><a href="/en/hotel-booking-widget/">Booking widget</a></li></ul></nav>
+    <!--/build:useful-->
+  </div>
+</footer>
+
+<!--conv:float--><a class="cv-float" href="https://t.me/+998909851216" target="_blank" rel="noopener" aria-label="Message us on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg></a><!--/conv:float-->
+
+<div class="lightbox" id="lightbox" hidden>
+  <button type="button" class="lightbox__close" id="lbClose" aria-label="Close" data-i18n-aria="a.close">×</button>
+  <img id="lbImg" src="" alt="">
+</div>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/conv.js"></script>
+</body>
+</html>

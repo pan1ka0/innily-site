@@ -1,24 +1,201 @@
 <!doctype html>
 <!-- INNILY — © 2026 pan1ka0 (https://github.com/pan1ka0). Все права защищены. -->
+<!-- Это русская страница и ШАБЛОН для uz/ и en/: python build_site.py (см. шапку скрипта). Блоки build:head и build:lang пересоздаёт скрипт. -->
 <html lang="ru">
 <head>
+<!--build:head-->
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; https://static.cloudflareinsights.com; style-src &#x27;self&#x27; https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27; https://app.innily.com https://cloudflareinsights.com; media-src &#x27;self&#x27;">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>INNILY — программа для гостиницы</title>
-<meta name="description" content="INNILY — программа для гостиниц: шахматка номеров, регистрация гостей, оплаты и долги по суткам, смены, касса, отчёты и Telegram-бот директора.">
-<meta name="theme-color" content="#1a0b2e">
-<meta property="og:type" content="website">
-<meta property="og:title" content="INNILY — программа для гостиницы">
-<meta property="og:description" content="Шахматка, регистрация гостей, оплаты, смены, касса и отчёты. Директор видит всё в Telegram.">
-<meta property="og:image" content="https://innily.com/img/og.jpg">
-<meta property="og:url" content="https://innily.com/">
+<title>INNILY — программа для гостиницы: шахматка, оплаты, онлайн-бронирование</title>
+<meta name="description" content="Программа для гостиниц Узбекистана: шахматка, регистрация гостей, оплаты и долги, смены и касса, онлайн-бронирование с Payme и Click. От 290 000 сум в месяц.">
+<meta name="theme-color" content="#1a0b2e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#110a1f" media="(prefers-color-scheme: dark)">
+<script src="js/theme.js"></script>
 <link rel="canonical" href="https://innily.com/">
+<link rel="alternate" hreflang="ru" href="https://innily.com/">
+<link rel="alternate" hreflang="uz" href="https://innily.com/uz/">
+<link rel="alternate" hreflang="en" href="https://innily.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://innily.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="INNILY">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="uz_UZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="INNILY — программа для гостиницы: шахматка, оплаты, онлайн-бронирование">
+<meta property="og:description" content="Шахматка, оплаты, смены и отчёты, бронирование и онлайн-оплата на сайте гостиницы. Директор видит всё в Telegram и в браузере. От 290 000 сум в месяц.">
+<meta property="og:url" content="https://innily.com/">
+<meta property="og:image" content="https://innily.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="492">
+<meta property="og:image:alt" content="Шахматка номеров в INNILY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="INNILY — программа для гостиницы: шахматка, оплаты, онлайн-бронирование">
+<meta name="twitter:description" content="Шахматка, оплаты, смены и отчёты, бронирование и онлайн-оплата на сайте гостиницы. Директор видит всё в Telegram и в браузере. От 290 000 сум в месяц.">
+<meta name="twitter:image" content="https://innily.com/img/og.jpg">
 <link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://innily.com/#org",
+      "name": "INNILY",
+      "url": "https://innily.com/",
+      "logo": "https://innily.com/img/logo.png",
+      "email": "support@innily.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@innily.com",
+        "availableLanguage": [
+          "ru",
+          "uz",
+          "en"
+        ],
+        "telephone": "+998909851216"
+      },
+      "telephone": "+998909851216"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://innily.com/#app",
+      "name": "INNILY",
+      "url": "https://innily.com/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "description": "Программа для гостиниц Узбекистана: шахматка, регистрация гостей, оплаты и долги, смены и касса, онлайн-бронирование с Payme и Click. От 290 000 сум в месяц.",
+      "inLanguage": "ru",
+      "image": "https://innily.com/img/og.jpg",
+      "publisher": {
+        "@id": "https://innily.com/#org"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "290000",
+        "priceCurrency": "UZS",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "290000",
+          "priceCurrency": "UZS",
+          "billingDuration": 1,
+          "unitCode": "MON"
+        },
+        "url": "https://innily.com/#pricing"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://innily.com/#faq",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужен ли постоянный интернет?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Программа работает на компьютере, база хранится у вас. Интернет нужен для Telegram-ботов, Google Таблиц, облачных функций (виджет на сайте, онлайн-оплата, кабинет в браузере), заявок и обновлений."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какой нужен компьютер?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Обычный компьютер или ноутбук с Windows 10 или 11."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На каких языках работает программа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Русский, узбекский (латиница) и английский. Язык можно сменить в настройках в любой момент."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Может ли директор смотреть из дома?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Через Telegram-бот и кабинет директора в Telegram, в браузере на app.innily.com (только просмотр) и в режиме просмотра на домашнем компьютере."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Данные в безопасности?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Каждый сотрудник входит под своим паролем и видит только то, что разрешено его роли. База копируется автоматически каждый день, а журнал действий изменить нельзя."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что хранится на моём компьютере, а что уходит в облако?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "База с гостями, паспортами и оплатами — на вашем компьютере. Облако INNILY директор подключает по желанию. Туда уходят цены, наличие и ограничения по типам номеров, а для кабинета в браузере и листка уборок — числа, даты и номера комнат, без имён, паспортов и телефонов гостей. Заявку с сайта (имя и контакты, которые гость ввёл сам) сервер хранит зашифрованной, пока программа её не заберёт; по онлайн-оплате — сумма и статус, данные карт к нам не попадают. Ресепшен с телефона работает со сквозным шифрованием: сервер эти данные прочитать не может."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли с Booking.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Прямого подключения к Booking.com пока нет — мы планируем его. Сейчас заявки с площадок приходят из писем на вашу почту, а ресепшен подтверждает их одной кнопкой. Свои брони и предоплату можно принимать на сайте гостиницы."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли принимать брони и предоплату на сайте гостиницы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Модуль бронирования вставляется на ваш сайт одной строкой кода, а предоплата идёт через Payme и Click. Для приёма платежей нужен договор гостиницы с Payme или Click. Ресепшен подтверждает каждую заявку."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сложно ли научиться?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Интерфейс простой, а установку и обучение сотрудников мы берём на себя."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько стоит?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Подписка от 290 000 сум в месяц для гостиницы до 10 номеров, дальше — доплата за каждый номер (таблица в разделе «Тарифы»). Год оплачивается как 10 месяцев. Точный расчёт — в калькуляторе в личном кабинете."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://innily.com/#video",
+      "name": "INNILY за 70 секунд",
+      "description": "Короткий обзор: шахматка, регистрация, оплаты и отчёты.",
+      "thumbnailUrl": "https://innily.com/video/poster-ru.jpg",
+      "contentUrl": "https://innily.com/video/innily-demo-ru.mp4",
+      "uploadDate": "2026-12-03",
+      "duration": "PT1M10S",
+      "inLanguage": "ru",
+      "publisher": {
+        "@id": "https://innily.com/#org"
+      }
+    }
+  ]
+}
+</script>
+<!--/build:head-->
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -29,24 +206,31 @@
       <img src="img/logo_96.png" alt="" width="40" height="40">
       <span class="brand__name">INNILY</span>
     </a>
-    <nav class="menu" id="menu" aria-label="Меню">
+    <nav class="menu" id="menu" aria-label="Меню" data-i18n-aria="a.menu">
       <a href="#features" data-i18n="nav.features">Возможности</a>
       <a href="#screens" data-i18n="nav.screens">Скриншоты</a>
-      <a href="#channels">Channel Manager</a>
-      <a href="#offer" data-i18n="nav.offer">Что вы получаете</a>
+      <a href="#security" data-i18n="nav.security">Безопасность</a>
+      <a href="#online" data-i18n="nav.online">Онлайн-бронирование</a>
+      <a href="#pricing" data-i18n="nav.pricing">Тарифы</a>
       <a href="#faq" data-i18n="nav.faq">Вопросы</a>
       <a class="show-sm" href="https://app.innily.com/register" data-app="register" data-i18n="cta.register">Регистрация</a>
       <a class="show-sm" href="https://app.innily.com/login" data-app="login" data-i18n="cta.login">Войти</a>
     </nav>
     <div class="top__right">
-      <div class="lang" role="group" aria-label="Язык / Til / Language">
-        <button type="button" data-lang="ru">RU</button>
-        <button type="button" data-lang="uz">UZ</button>
-        <button type="button" data-lang="en">EN</button>
+<!--build:lang-->
+      <div class="lang" role="group" aria-label="Язык">
+        <a href="./" hreflang="ru" lang="ru" data-lang="ru" aria-current="page">RU</a>
+        <a href="uz/" hreflang="uz" lang="uz" data-lang="uz">UZ</a>
+        <a href="en/" hreflang="en" lang="en" data-lang="en">EN</a>
       </div>
+<!--/build:lang-->
+      <button class="theme-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Тёмная тема" data-i18n-aria="a.theme">
+        <svg class="t-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="t-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
       <a class="login-link hide-sm" href="https://app.innily.com/login" data-app="login" data-i18n="cta.login">Войти</a>
       <a class="btn btn--primary btn--sm hide-sm" href="https://app.innily.com/register" data-app="register" data-i18n="cta.register">Регистрация</a>
-      <button class="burger" type="button" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu">
+      <button class="burger" type="button" id="burger" aria-label="Меню" data-i18n-aria="a.menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -66,13 +250,14 @@
     <div class="hero__text">
       <p class="pill" data-i18n="hero.badge">Программа для гостиниц</p>
       <h1 data-i18n="hero.title">Вся гостиница — в одной программе</h1>
-      <p class="hero__lead" data-i18n="hero.lead">Шахматка номеров, регистрация гостей, оплаты по суткам и долги, смены, касса и отчёты. Директор видит всё в Telegram — даже из дома.</p>
+      <p class="hero__lead" data-i18n="hero.lead">Шахматка номеров, регистрация гостей, оплаты по суткам и долги, смены, касса и отчёты. Бронирование и онлайн-оплата на сайте гостиницы. Директор видит всё в Telegram и в браузере — даже из дома.</p>
       <div class="hero__cta">
         <a class="btn btn--primary" href="https://app.innily.com/register" data-app="register" data-i18n="hero.cta1">Бесплатная демонстрация</a>
-        <a class="btn btn--ghost" href="https://app.innily.com/login" data-app="login" data-i18n="cta.login">Войти</a>
+        <a class="btn btn--ghost" href="#pricing" data-i18n="hero.cta2">Тарифы</a>
+        <!--conv:hero-tg--><a class="btn cv-tg cv-tg--hero" href="https://t.me/+998909851216" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg><span>Написать в Telegram</span></a><!--/conv:hero-tg-->
       </div>
       <ul class="hero__points">
-        <li data-i18n="hero.p1">Данные хранятся у вас на компьютере</li>
+        <li data-i18n="hero.p1">База гостей — на вашем компьютере, облако по желанию</li>
         <li data-i18n="hero.p2">Русский, узбекский и английский</li>
         <li data-i18n="hero.p3">Бесплатные обновления</li>
       </ul>
@@ -80,9 +265,9 @@
     <figure class="hero__shot">
       <div class="window" id="heroWindow">
         <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>INNILY</span></div>
-        <img src="img/chess_timeline.webp" width="1680" height="960" alt="Шахматка номеров в INNILY" data-i18n-alt="alt.timeline">
+        <img src="img/chess_timeline.webp" srcset="img/chess_timeline-800.webp 800w, img/chess_timeline.webp 1680w" sizes="(max-width: 900px) 100vw, 58vw" width="1680" height="960" alt="Шахматка номеров в INNILY" data-i18n-alt="alt.timeline">
       </div>
-      <!-- «живые» события поверх скриншота (тексты — в js/i18n.js, live.1…live.6) -->
+      <!-- «живые» события поверх скриншота (тексты — в i18n.json, live.1…live.6) -->
       <div class="live live--a" aria-hidden="true"><span class="live__dot"></span><span class="live__text"></span></div>
       <div class="live live--b" aria-hidden="true"><span class="live__dot"></span><span class="live__text"></span></div>
     </figure>
@@ -90,14 +275,27 @@
 </section>
 
 <!-- ===== Цифры ===== -->
-<section class="stats" aria-label="INNILY в цифрах">
+<section class="stats" aria-label="INNILY в цифрах" data-i18n-aria="a.stats">
   <div class="wrap stats__in">
     <div class="stat"><b><span class="count" data-to="3">3</span></b><span data-i18n="st.1">языка интерфейса</span></div>
-    <div class="stat"><b><span class="count" data-to="6">6</span></b><span data-i18n="st.2">видов оплаты: наличные, Uzcard, Humo, Click, Visa, безнал</span></div>
+    <div class="stat"><b><span class="count" data-to="7">7</span></b><span data-i18n="st.2">видов оплаты, в том числе онлайн Payme и Click</span></div>
     <div class="stat"><b><span class="count" data-to="3">3</span> PDF</b><span data-i18n="st.3">отчёта при закрытии смены</span></div>
-    <div class="stat"><b><span class="count" data-to="100">100</span>%</b><span data-i18n="st.4">данных — на вашем компьютере</span></div>
+    <div class="stat"><b data-i18n="pr.num">290&nbsp;000</b><span data-i18n="st.4">сум в месяц — старт, всё включено</span></div>
   </div>
 </section>
+
+<!--conv:video--><section class="section section--tint cv-video" id="video">
+  <div class="wrap wrap--narrow">
+    <div class="head head--center">
+      <p class="eyebrow">Видео</p>
+      <h2>INNILY за 70 секунд</h2>
+      <p class="head__sub">Короткий обзор: шахматка, регистрация, оплаты и отчёты.</p>
+    </div>
+    <div class="cv-video__box cv-video__box--file">
+      <video controls preload="none" playsinline width="1280" height="720" poster="video/poster-ru.jpg" title="Видео об INNILY" aria-label="Видео об INNILY"><source src="video/innily-demo-ru.mp4" type="video/mp4"></video>
+    </div>
+  </div>
+</section><!--/conv:video-->
 
 <!-- ===== Возможности ===== -->
 <section class="section" id="features">
@@ -107,6 +305,8 @@
       <h2 data-i18n="f.title">Всё, что нужно ресепшену и директору</h2>
       <p class="head__sub" data-i18n="f.sub">Каждая функция сделана по реальным задачам гостиницы.</p>
     </div>
+
+    <h3 class="fcat" data-i18n="fc1.t">Ресепшен и проживание</h3>
     <div class="grid">
       <article class="card">
         <div class="card__ico" aria-hidden="true">▦</div>
@@ -121,7 +321,7 @@
       <article class="card">
         <div class="card__ico" aria-hidden="true">💳</div>
         <h3 data-i18n="f3.t">Оплаты и долги по суткам</h3>
-        <p data-i18n="f3.d">Расчётный час 12:00 — сутки и долг считаются сами. Таблица «Оплата по суткам» показывает, что оплачено, а что нет. Наличные, Uzcard, Humo, Click, Visa, безнал.</p>
+        <p data-i18n="f3.d">Расчётный час 12:00 — сутки и долг считаются сами. Таблица «Оплата по суткам» показывает, что оплачено, а что нет. Наличные, Uzcard, Humo, Click, Visa, безнал, Payme.</p>
       </article>
       <article class="card">
         <div class="card__ico" aria-hidden="true">🔐</div>
@@ -129,44 +329,91 @@
         <p data-i18n="f4.d">Закрытие смены в один клик: передача кассы или инкассация, расходы из кассы и готовые PDF-отчёты «Cash», «Терминал» и «Мини Бар».</p>
       </article>
       <article class="card">
-        <div class="card__ico" aria-hidden="true">📨</div>
-        <h3 data-i18n="f6.t">Брони и заявки с сайтов</h3>
-        <p data-i18n="f6.d">Бронирование с проверкой занятости. Заявки с Booking.com и других сайтов (через Channex или почту) и от гостей через ваш Telegram-бот.</p>
+        <div class="card__ico" aria-hidden="true">🥤</div>
+        <h3 data-i18n="f5.t">Мини-бар, услуги и квитанции</h3>
+        <p data-i18n="f5.d">Прайс-лист услуг от директора, остатки мини-бара по сменам, продажа в долг — сразу в счёт гостя. Квитанция с реквизитами гостиницы — печать или PDF.</p>
       </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🧹</div>
+        <h3 data-i18n="f14.t">Листок уборок</h3>
+        <p data-i18n="f14.d">Каждый день — готовый листок: какие номера убирать полностью, какие просто. PDF или мини-приложение в Telegram: горничные отмечают «убрано» с телефона.</p>
+      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc2.t">Цены, брони и онлайн</h3>
+    <div class="grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💲</div>
+        <h3 data-i18n="f13.t">Цены и наличие</h3>
+        <p data-i18n="f13.d">Календарь цен по типам номеров и тарифам, минимум ночей и стоп-продажа. Подсказки цен по загрузке (сами цены не меняют), номера «вне продажи» на ремонт, питание в тарифах.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📨</div>
+        <h3 data-i18n="f6.t">Брони и заявки</h3>
+        <p data-i18n="f6.d">Бронирование с проверкой занятости. Заявки с сайта гостиницы, из Telegram-бота и из писем площадок — ресепшен подтверждает одной кнопкой.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">⭐</div>
+        <h3 data-i18n="f16.t">Отзывы гостей</h3>
+        <p data-i18n="f16.d">После выезда Telegram-бот просит оценку у гостя, который бронировал через него. Хорошая оценка ведёт на Google Карты или Booking.com, плохая приходит директору, а не в интернет.</p>
+      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc3.t">Директор и аналитика</h3>
+    <div class="grid">
       <article class="card">
         <div class="card__ico" aria-hidden="true">📱</div>
         <h3 data-i18n="f7.t">Директор в Telegram</h3>
-        <p data-i18n="f7.d">Бот присылает каждую оплату, загрузку утром и вечером, итоги и PDF-отчёты смены. Кабинет директора в Telegram — шахматка, гости и финансы прямо с телефона.</p>
+        <p data-i18n="f7.d">Бот присылает каждую оплату, итоги и PDF-отчёты смены; загрузку — по команде. Кабинет директора в Telegram — шахматка, гости и финансы прямо с телефона.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖥</div>
+        <h3 data-i18n="f17.t">Кабинет в браузере</h3>
+        <p data-i18n="f17.d">На app.innily.com: загрузка, шахматка, отчёты, финансы и листок уборок — только просмотр, вход с двухфакторной защитой. Имён, паспортов и телефонов гостей в кабинете нет.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🏨</div>
+        <h3 data-i18n="f22.t">Несколько гостиниц</h3>
+        <p data-i18n="f22.d">Сеть гостиниц в одном аккаунте: сводка по всем и переключение между ними в кабинете директора.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📲</div>
+        <h3 data-i18n="f18.t">Ресепшен с телефона</h3>
+        <p data-i18n="f18.d">Принять оплату, выселить гостя или отметить уборку с телефона, в Telegram. Вход по PIN, данные шифруются между телефоном и программой.</p>
       </article>
       <article class="card">
         <div class="card__ico" aria-hidden="true">📊</div>
-        <h3 data-i18n="f8.t">Финансы и отчёты</h3>
-        <p data-i18n="f8.d">Выручка, загрузка в процентах, средняя цена за сутки, графики. Выгрузка в Excel и автоматическая отправка оплат в Google Таблицы.</p>
+        <h3 data-i18n="f8.t">Финансы и аналитика</h3>
+        <p data-i18n="f8.d">Выручка, загрузка, ADR и RevPAR, источники броней, прогноз загрузки на 90 дней. Отчёт по фирмам с готовым счётом в Excel; выгрузка в Excel и Google Таблицы.</p>
       </article>
       <article class="card">
-        <div class="card__ico" aria-hidden="true">🥤</div>
-        <h3 data-i18n="f5.t">Мини-бар и доп. услуги</h3>
-        <p data-i18n="f5.d">Прайс-лист услуг от директора, остатки мини-бара по сменам, продажа в долг — сразу в счёт гостя.</p>
+        <div class="card__ico" aria-hidden="true">✅</div>
+        <h3 data-i18n="f19.t">Разрешения директора</h3>
+        <p data-i18n="f19.d">Если ресепшен сам не может (отмена чужой оплаты, скидка выше лимита), он отправляет запрос — директор разрешает или отклоняет одной кнопкой в Telegram.</p>
       </article>
-      <article class="card">
-        <div class="card__ico" aria-hidden="true">🧾</div>
-        <h3 data-i18n="f9.t">Квитанции</h3>
-        <p data-i18n="f9.d">Квитанция с реквизитами гостиницы — печать или PDF за пару секунд.</p>
-      </article>
+    </div>
+
+    <h3 class="fcat" data-i18n="fc4.t">Порядок и надёжность</h3>
+    <div class="grid grid--2">
       <article class="card">
         <div class="card__ico" aria-hidden="true">👥</div>
         <h3 data-i18n="f10.t">Права и журнал действий</h3>
-        <p data-i18n="f10.d">Роли «Администратор», «Бухгалтерия», «Директор». Важные действия — только директору. Журнал записывает каждое действие, и изменить его нельзя.</p>
+        <p data-i18n="f10.d">Роли «Администратор», «Бухгалтерия», «Директор». Важные действия — директору или по его разрешению. Журнал записывает каждое действие, и изменить его нельзя.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖧</div>
+        <h3 data-i18n="f20.t">Несколько компьютеров</h3>
+        <p data-i18n="f20.d">Общая база для нескольких компьютеров в одной сети: главный компьютер и подключённые. Соединение защищено, сопряжение — по одноразовому коду.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🧾</div>
+        <h3 data-i18n="f21.t">Учёт и перенос данных</h3>
+        <p data-i18n="f21.d">Помощник E-mehmon: данные гостя для регистрации копируются в один клик. Отметки о фискальных чеках (без автоматического пробития), выгрузка в 1С, перенос номеров, гостей и броней из Excel.</p>
       </article>
       <article class="card">
         <div class="card__ico" aria-hidden="true">⚙</div>
-        <h3 data-i18n="f11.t">Работает сама</h3>
-        <p data-i18n="f11.d">Автовыселение после расчётного часа (должника не выселяет), уборки закрываются сами, база каждый день копируется автоматически.</p>
-      </article>
-      <article class="card">
-        <div class="card__ico" aria-hidden="true">🔄</div>
-        <h3 data-i18n="f12.t">Обновления</h3>
-        <p data-i18n="f12.d">Новые версии приходят сами и ставятся одной кнопкой — с проверкой цифровой подписи.</p>
+        <h3 data-i18n="f11.t">Работает сама и обновляется</h3>
+        <p data-i18n="f11.d">Автовыселение после расчётного часа (должника не выселяет), уборки закрываются сами, база копируется каждый день. Новые версии ставятся одной кнопкой — с проверкой цифровой подписи.</p>
       </article>
     </div>
   </div>
@@ -180,7 +427,7 @@
       <h2 data-i18n="s.title">Посмотрите, как это выглядит</h2>
       <p class="head__sub" data-i18n="s.sub">Снимки настоящей программы. Гости и суммы — вымышленные.</p>
     </div>
-    <div class="tabs" role="tablist" aria-label="Скриншоты">
+    <div class="tabs" role="tablist" aria-label="Скриншоты" data-i18n-aria="a.shots">
       <button type="button" role="tab" aria-selected="true" data-shot="dashboard" data-i18n="s.t1">Главная</button>
       <button type="button" role="tab" aria-selected="false" data-shot="chess_timeline" data-i18n="s.t2">Шахматка: ленты</button>
       <button type="button" role="tab" aria-selected="false" data-shot="chess_cells" data-i18n="s.t3">Шахматка: клетки</button>
@@ -189,9 +436,9 @@
       <button type="button" role="tab" aria-selected="false" data-shot="reports" data-i18n="s.t6">Отчёты</button>
     </div>
     <figure class="viewer">
-      <button type="button" class="window window--btn" id="shotOpen" aria-label="Открыть крупно">
+      <button type="button" class="window window--btn" id="shotOpen" aria-label="Открыть крупно" data-i18n-aria="a.shot_open">
         <span class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>INNILY</span></span>
-        <img id="shotImg" src="img/dashboard.webp" width="1680" height="960" alt="Главная INNILY" loading="lazy">
+        <img id="shotImg" src="img/dashboard.webp" srcset="img/dashboard-800.webp 800w, img/dashboard.webp 1680w" sizes="(max-width: 900px) 100vw, 1200px" width="1680" height="960" alt="Главная: заезды и выезды на сегодня, свободные номера, уборки, загрузка и должники." data-i18n-alt="s.c1" loading="lazy">
       </button>
       <figcaption id="shotCap" data-i18n="s.c1">Главная: заезды и выезды на сегодня, свободные номера, уборки, загрузка и должники.</figcaption>
     </figure>
@@ -206,10 +453,11 @@
       <h2 data-i18n="d.title">Гостиница под контролем — даже из дома</h2>
       <ul class="checks">
         <li data-i18n="d.l1">Каждая оплата — сообщением: кто оплатил, номер, сумма, чья смена.</li>
-        <li data-i18n="d.l2">Загрузка гостиницы в 07:00 и 22:00 — в чат гостиницы.</li>
+        <li data-i18n="d.l2">Загрузка гостиницы — в чат гостиницы по команде или кнопке на Главной.</li>
         <li data-i18n="d.l3">При закрытии смены — 3 PDF-отчёта в ваш канал.</li>
         <li data-i18n="d.l4">Кабинет директора в Telegram: шахматка, гости, финансы, журнал.</li>
-        <li data-i18n="d.l5">Исправить или отменить оплату может только директор — и только с причиной.</li>
+        <li data-i18n="d.l6">Кабинет в браузере на app.innily.com: загрузка, отчёты, финансы — только просмотр, без личных данных гостей.</li>
+        <li data-i18n="d.l5">Исправить сумму оплаты может только директор, отменить — сотрудник только свою и в текущей смене. Всегда с причиной и записью в журнал.</li>
       </ul>
     </div>
     <div class="phone" aria-hidden="true">
@@ -226,7 +474,7 @@
         <div class="msg">
           <b data-i18n="d.m2a">📊 Загрузка на сегодня</b>
           <span data-i18n="d.m2b">Занято: 8 из 14 · Бронь: 2 · Свободно: 4</span>
-          <time>07:00</time>
+          <time>12:30</time>
         </div>
         <div class="msg msg--file">
           <span class="file">PDF</span>
@@ -238,32 +486,222 @@
   </div>
 </section>
 
-<!-- ===== Этап 2: менеджер каналов (скоро) ===== -->
-<section class="section section--tint" id="channels">
+<!-- ===== Безопасность и данные (trust) ===== -->
+<section class="section section--tint" id="security">
   <div class="wrap">
     <div class="head">
-      <p class="eyebrow"><span class="soon" data-i18n="cm.soon">Скоро</span> <span data-i18n="cm.eyebrow">Следующий этап</span></p>
-      <h2>INNILY Channel Manager</h2>
-      <p class="head__sub" data-i18n="cm.sub">Продавайте номера на всех сайтах бронирования из одного окна. Цены и наличие синхронизируются сами, а брони со всех площадок собираются в одном месте — без овербукинга.</p>
+      <p class="eyebrow" data-i18n="tr.sec.eyebrow">Безопасность и данные</p>
+      <h2 data-i18n="tr.sec.title">Данные гостей остаются у вас</h2>
+      <p class="head__sub" data-i18n="tr.sec.sub">Программа работает на компьютере гостиницы. Облако — по желанию директора, и в него уходит только то, что нужно для функции, которую вы включили.</p>
+    </div>
+    <div class="tr-panels">
+      <div class="tr-panel tr-panel--local">
+        <h3 data-i18n="tr.sec.l.t">На вашем компьютере</h3>
+        <ul class="checks">
+          <li data-i18n="tr.sec.l1">База гостей, паспортные данные, оплаты и журнал действий хранятся на компьютере гостиницы.</li>
+          <li data-i18n="tr.sec.l2">Облако подключать не обязательно: без него программа работает и без интернета.</li>
+          <li data-i18n="tr.sec.l3">Копия базы создаётся автоматически каждый день.</li>
+        </ul>
+      </div>
+      <div class="tr-panel tr-panel--cloud">
+        <h3 data-i18n="tr.sec.r.t">В облаке INNILY — только по желанию</h3>
+        <ul class="checks">
+          <li data-i18n="tr.sec.r1">Цены, наличие и ограничения по типам номеров.</li>
+          <li data-i18n="tr.sec.r2">Для кабинета в браузере и листка уборок — числа, даты и номера комнат, без имён, паспортов и телефонов гостей.</li>
+          <li data-i18n="tr.sec.r3">Заявка с сайта (то, что гость ввёл сам) хранится на сервере зашифрованной, пока программа её не заберёт.</li>
+          <li data-i18n="tr.sec.r4">Онлайн-оплата — только сумма и статус; данные карт к нам не попадают.</li>
+          <li data-i18n="tr.sec.r5">Ресепшен с телефона — со сквозным шифрованием: сервер эти данные прочитать не может.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid tr-grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🔑</div>
+        <h3 data-i18n="tr.sec.c1.t">Роли и права</h3>
+        <p data-i18n="tr.sec.c1.d">«Администратор», «Бухгалтерия», «Директор»: каждый видит и делает только своё. Паспортные данные — по отдельному праву.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📜</div>
+        <h3 data-i18n="tr.sec.c2.t">Журнал, который нельзя изменить</h3>
+        <p data-i18n="tr.sec.c2.d">Каждое действие записывается с именем сотрудника. Править и удалять записи нельзя — даже директору.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💾</div>
+        <h3 data-i18n="tr.sec.c3.t">Копии каждый день</h3>
+        <p data-i18n="tr.sec.c3.d">База копируется автоматически, а перед обновлением программы делается отдельная копия.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📱</div>
+        <h3 data-i18n="tr.sec.c4.t">Двухфакторная защита</h3>
+        <p data-i18n="tr.sec.c4.d">Вход в кабинет в браузере защищён одноразовым кодом из приложения-аутентификатора.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🔒</div>
+        <h3 data-i18n="tr.sec.c5.t">Шифрование между компьютерами</h3>
+        <p data-i18n="tr.sec.c5.d">Компьютеры одной сети соединяются по защищённому каналу (TLS). Новый компьютер добавляется одноразовым кодом, отключить его может директор.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">✍</div>
+        <h3 data-i18n="tr.sec.c6.t">Подписанные лицензия и обновления</h3>
+        <p data-i18n="tr.sec.c6.d">Лицензия привязана к компьютеру и подписана цифровой подписью. Обновление ставится только после проверки подписи.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💳</div>
+        <h3 data-i18n="tr.sec.c7.t">Номера карт скрываются</h3>
+        <p data-i18n="tr.sec.c7.d">Если номер карты попал в заявку или письмо, программа заменяет его на «**** 1234» до сохранения.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">✅</div>
+        <h3 data-i18n="tr.sec.c8.t">Важное — по разрешению директора</h3>
+        <p data-i18n="tr.sec.c8.d">Отмена чужой оплаты, скидка выше лимита: сотрудник отправляет запрос, директор отвечает одной кнопкой в Telegram.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Онлайн-бронирование и оплата ===== -->
+<section class="section section--tint" id="online">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="cm.eyebrow">Онлайн-бронирование и оплата</p>
+      <h2 data-i18n="cm.title">Принимайте брони и предоплату на сайте гостиницы</h2>
+      <p class="head__sub" data-i18n="cm.sub">Гости бронируют напрямую — без комиссии площадкам. Цены и наличие берутся из программы, поэтому овербукинга на вашем сайте не бывает.</p>
     </div>
     <div class="cm">
       <div class="cm__list">
-        <div class="cm__item"><b data-i18n="cm1.t">📅 Календарь цен и наличия</b><p data-i18n="cm1.d">Цены, свободные номера, минимум ночей и стоп-продажа по дням — с массовым обновлением на месяцы вперёд.</p></div>
-        <div class="cm__item"><b data-i18n="cm2.t">🔄 Синхронизация с площадками</b><p data-i18n="cm2.d">Бронь с одного сайта сразу уменьшает наличие на всех остальных.</p></div>
-        <div class="cm__item"><b data-i18n="cm3.t">🧾 Все брони в одном списке</b><p data-i18n="cm3.d">Новые, изменённые и отменённые брони со всех сайтов, история изменений.</p></div>
-        <div class="cm__item"><b data-i18n="cm4.t">🛏 Модуль бронирования для сайта</b><p data-i18n="cm4.d">Гости бронируют прямо на сайте гостиницы — без комиссии площадкам.</p></div>
-        <div class="cm__item"><b data-i18n="cm5.t">💬 Сообщения и отзывы</b><p data-i18n="cm5.d">Переписка с гостями и отзывы с площадок — в одном месте, с ответами из кабинета.</p></div>
-        <div class="cm__item"><b data-i18n="cm6.t">📈 Аналитика и API</b><p data-i18n="cm6.d">Загрузка, ADR, RevPAR, доля каналов и комиссии; открытый API и вебхуки для своих систем.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Работает</span><b data-i18n="cm1.t">🛏 Модуль бронирования для сайта</b><p data-i18n="cm1.d">Вставьте одну строку кода на сайт гостиницы: гость выбирает даты и тип номера, видит цену и наличие и отправляет заявку. Ресепшен подтверждает, гость получает письмо и страницу статуса.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Работает</span><b data-i18n="cm2.t">💳 Онлайн-предоплата Payme и Click</b><p data-i18n="cm2.d">После подтверждения гость платит картой: первая ночь, процент или вся сумма — как решит гостиница. Оплата сама попадает в счёт гостя при регистрации.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Работает</span><b data-i18n="cm3.t">📅 Календарь цен и наличия</b><p data-i18n="cm3.d">Цены по типам номеров и тарифам, минимум ночей и стоп-продажа по дням. Программа сама отправляет цены и наличие в облако INNILY.</p></div>
+        <div class="cm__item"><span class="ok" data-i18n="cm.ok">Работает</span><b data-i18n="cm4.t">🧾 Все заявки в одном списке</b><p data-i18n="cm4.d">Заявки с вашего сайта, из Telegram-бота и из писем площадок — в разделе «Заявки». Подтвердили или отклонили — гость получает ответ.</p></div>
       </div>
       <div class="cm__side">
-        <p class="cm__label" data-i18n="cm.ota">Площадки, которые планируем подключить</p>
+        <p class="cm__label"><span class="soon" data-i18n="cm.soon">Планируем</span> <span data-i18n="cm.ota">Прямое подключение к площадкам</span></p>
         <div class="otas">
           <span>Booking.com</span><span>Airbnb</span><span>Expedia</span><span>Agoda</span><span>Trip.com</span>
           <span>Ostrovok</span><span data-i18n="cm.yandex">Яндекс Путешествия</span><span>Google Hotel Ads</span><span>Vrbo</span><span>Hostelworld</span>
         </div>
-        <p class="cm__note" data-i18n="cm.note">Площадки подключаются по мере получения официального доступа к их системам. Запишитесь — сообщим о запуске первыми.</p>
-        <a class="btn btn--primary btn--wide" href="https://app.innily.com/register" data-app="register" data-i18n="cm.btn">Записаться в список ожидания</a>
+        <p class="cm__note" data-i18n="cm.note">Основа собственного Channel Manager уже создана и проверяется на тестовом подключении. Прямого подключения к Booking.com и другим площадкам пока нет — оно появится по мере получения их официального доступа. Зарегистрируйтесь — сообщим о запуске первыми.</p>
+        <a class="btn btn--primary btn--wide" href="https://app.innily.com/register" data-app="register" data-i18n="cm.btn">Зарегистрироваться</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Для сетей и больших гостиниц (trust) ===== -->
+<section class="section" id="chains">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="tr.ent.eyebrow">Для сетей и больших гостиниц</p>
+      <h2 data-i18n="tr.ent.title">Растёт вместе с вашим бизнесом</h2>
+      <p class="head__sub" data-i18n="tr.ent.sub">Несколько гостиниц, несколько компьютеров, десятки номеров — без смены программы.</p>
+    </div>
+    <div class="grid tr-grid">
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🏨</div>
+        <h3 data-i18n="tr.ent.c1.t">Несколько гостиниц у одного директора</h3>
+        <p data-i18n="tr.ent.c1.d">Сеть в одном аккаунте: сводка по всем гостиницам и переключение между ними в кабинете директора. Лицензия — на каждую гостиницу по числу её номеров.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🖧</div>
+        <h3 data-i18n="tr.ent.c2.t">Несколько компьютеров в одной сети</h3>
+        <p data-i18n="tr.ent.c2.d">Ресепшен, бухгалтерия и директор работают в одной базе. Один главный компьютер, остальные подключаются по сети — ключ активации нужен только главному.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">📋</div>
+        <h3 data-i18n="tr.ent.c3.t">Отчёты для больших гостиниц</h3>
+        <p data-i18n="tr.ent.c3.d">В отчёты смены попадают номера с движением за смену, полосами по 16 — листы остаются читаемыми и в большой гостинице.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">💲</div>
+        <h3 data-i18n="tr.ent.c4.t">Календарь цен и наличия</h3>
+        <p data-i18n="tr.ent.c4.d">Цены по типам номеров и тарифам, минимум ночей, стоп-продажа. Это основа для подключения к площадкам; прямого подключения к ним пока нет.</p>
+      </article>
+      <article class="card">
+        <div class="card__ico" aria-hidden="true">🛏</div>
+        <h3 data-i18n="tr.ent.c5.t">Бронирование на сайте гостиницы</h3>
+        <p data-i18n="tr.ent.c5.d">Модуль вставляется на сайт одной строкой кода. Цены и наличие берутся из программы, заявки приходят ресепшену, предоплата — через Payme и Click.</p>
+      </article>
+      <article class="card tr-card-cta">
+        <a class="btn btn--primary" href="#lead" data-i18n="tr.ent.cta1">Обсудить подключение</a>
+        <a class="btn btn--outline" href="#pricing" data-i18n="tr.ent.cta2">Как считается цена для 61+ номеров</a>
+        <p class="tr-cta__note" data-i18n="tr.ent.note">С 61-го номера доплата снижается до 11 000 сум за номер в месяц.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Тарифы ===== -->
+<section class="section" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="nav.pricing">Тарифы</p>
+      <h2 data-i18n="pr.title">Понятная цена — по числу номеров</h2>
+      <p class="head__sub" data-i18n="pr.sub">Все возможности программы, обновления и техподдержка входят в цену. Платите только за номера.</p>
+    </div>
+    <div class="pricing">
+      <div class="plan">
+        <p class="plan__label" data-i18n="pr.from">Стоимость от</p>
+        <p class="plan__price"><b data-i18n="pr.num">290&nbsp;000</b> <span data-i18n="pr.cur">сум в месяц</span></p>
+        <p class="plan__rooms" data-i18n="pr.rooms">до 10 номеров включительно</p>
+        <ul class="plan__list">
+          <li data-i18n="pr.b1">Все возможности программы</li>
+          <li data-i18n="pr.b2">Обновления и техподдержка — без доплат</li>
+          <li data-i18n="pr.b3">Год — по цене 10 месяцев: 2 месяца в подарок</li>
+        </ul>
+        <a class="btn btn--primary btn--wide" href="https://app.innily.com/register" data-app="register" data-i18n="pr.btn">Рассчитать для моей гостиницы</a>
+        <p class="plan__note" data-i18n="pr.note">Точный расчёт — в калькуляторе подписки в личном кабинете после регистрации.</p>
+      </div>
+      <div class="tiers">
+        <table>
+          <caption data-i18n="pr.tcap">Стоимость подписки в месяц</caption>
+          <thead><tr><th scope="col" data-i18n="pr.th1">Номеров в гостинице</th><th scope="col" data-i18n="pr.th2">Цена</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="pr.r1">до 10</th><td data-i18n="pr.p1">290 000 сум</td></tr>
+            <tr><th scope="row" data-i18n="pr.r2">с 11 по 30-й</th><td data-i18n="pr.p2">+22 000 сум за каждый номер</td></tr>
+            <tr><th scope="row" data-i18n="pr.r3">с 31 по 60-й</th><td data-i18n="pr.p3">+16 000 сум за каждый номер</td></tr>
+            <tr><th scope="row" data-i18n="pr.r4">61 и больше</th><td data-i18n="pr.p4">+11 000 сум за каждый номер</td></tr>
+          </tbody>
+        </table>
+        <p class="tiers__ex" data-i18n="pr.ex">Пример: 20 номеров — 510 000 сум в месяц; за год — 5 100 000 сум.</p>
+      </div>
+    </div>
+
+    <!-- === conv: калькулятор (показывается скриптом js/conv.js; без JS остаётся таблица выше) === -->
+    <div class="cv-calc" id="cvCalc" data-max="300" hidden>
+      <h3 data-i18n="cv.calc.title">Калькулятор: сколько это стоит для вашей гостиницы</h3>
+      <div class="cv-calc__in">
+        <label for="cvRooms" data-i18n="cv.calc.rooms">Количество номеров</label>
+        <div class="cv-calc__row">
+          <input type="range" id="cvRange" min="1" max="300" value="20" aria-label="Количество номеров" data-i18n-aria="cv.calc.rooms">
+          <input type="number" id="cvRooms" min="1" max="300" value="20" inputmode="numeric">
+        </div>
+      </div>
+      <div class="cv-calc__out" aria-live="polite">
+        <div class="cv-calc__box"><span data-i18n="cv.calc.m">В месяц</span><b><span id="cvMonth">510&nbsp;000</span> <span data-i18n="cv.calc.cur">сум</span></b><small><span id="cvRoom">25&nbsp;500</span> <span data-i18n="cv.calc.cur">сум</span> <span data-i18n="cv.calc.room">за номер в месяц</span></small></div>
+        <div class="cv-calc__box cv-calc__box--main"><span data-i18n="cv.calc.y">За год (оплата 10 месяцев)</span><b><span id="cvYear">5&nbsp;100&nbsp;000</span> <span data-i18n="cv.calc.cur">сум</span></b><small><span data-i18n="cv.calc.save">Экономия при оплате за год</span>: <span id="cvSave">1&nbsp;020&nbsp;000</span> <span data-i18n="cv.calc.cur">сум</span></small></div>
+      </div>
+      <p class="cv-calc__note" data-i18n="cv.calc.note">Расчёт ориентировочный и совпадает с калькулятором в личном кабинете. Оплата в сумах.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Как начать (trust) ===== -->
+<section class="section section--tint" id="start">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-i18n="tr.st.eyebrow">Как начать</p>
+      <h2 data-i18n="tr.st.title">От заявки до работы — за несколько шагов</h2>
+    </div>
+    <ol class="tr-steps">
+      <li class="tr-step"><b data-i18n="tr.st.s1.t">Регистрация и демонстрация</b><span data-i18n="tr.st.s1.d">Зарегистрируйтесь в кабинете и посмотрите программу — демонстрация бесплатная.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s2.t">Установка и ключ активации</b><span data-i18n="tr.st.s2.d">Устанавливаем программу на компьютер ресепшена и вводим ключ — тест 7 дней, затем подписка.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s3.t">Перенос данных из Excel</b><span data-i18n="tr.st.s3.d">Номера, историю гостей и будущие брони загружаем из вашего файла — с проверкой перед импортом.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s4.t">Номера, цены и сотрудники</b><span data-i18n="tr.st.s4.d">Заводим номера и типы, календарь цен, учётные записи и роли сотрудников.</span></li>
+      <li class="tr-step"><b data-i18n="tr.st.s5.t">Обучение и поддержка</b><span data-i18n="tr.st.s5.d">Учим сотрудников работать в программе; дальше — поддержка по почте support@innily.com.</span></li>
+    </ol>
+    <div class="tr-cta">
+      <a class="btn btn--primary" href="https://app.innily.com/register" data-app="register" data-i18n="tr.st.cta1">Бесплатная демонстрация</a>
+      <a class="btn btn--outline" href="#lead" data-i18n="tr.st.cta2">Оставить заявку</a>
     </div>
   </div>
 </section>
@@ -279,21 +717,58 @@
       <div class="offer__item"><span class="num">01</span><h3 data-i18n="o1.t">Бесплатная демонстрация</h3><p data-i18n="o1.d">Покажем программу до покупки и ответим на все вопросы.</p></div>
       <div class="offer__item"><span class="num">02</span><h3 data-i18n="o2.t">Установка и обучение</h3><p data-i18n="o2.d">Установим на компьютер ресепшена, заведём номера и научим сотрудников.</p></div>
       <div class="offer__item"><span class="num">03</span><h3 data-i18n="o3.t">Бесплатные обновления</h3><p data-i18n="o3.d">Новые возможности приходят сами, без доплат.</p></div>
-      <div class="offer__item"><span class="num">04</span><h3 data-i18n="o4.t">Техподдержка</h3><p data-i18n="o4.d">Отвечаем по почте support@innily.com.</p></div>
-    </div>
-    <div class="price">
-      <div>
-        <p class="price__label" data-i18n="p.label">Стоимость</p>
-        <p class="price__value" data-i18n="p.value">По запросу</p>
-        <p class="price__text" data-i18n="p.text">Оставьте заявку — расскажем о цене и условиях для вашей гостиницы.</p>
-      </div>
-      <a class="btn btn--primary" href="https://app.innily.com/register" data-app="register" data-i18n="p.btn">Узнать цену</a>
+      <div class="offer__item"><span class="num">04</span><h3 data-i18n="o4.t">Техподдержка</h3><p data-i18n="o4.d">Отвечаем по почте support@innily.com и в обращениях в личном кабинете.</p></div>
     </div>
     <p class="extra"><span class="extra__tag" data-i18n="x.tag">Дополнительно</span> <span data-i18n="x.text">Создание и обновление сайта для вашей гостиницы — за отдельную плату.</span></p>
   </div>
 </section>
 
-<!-- ===== Партнёры — временно сняты с сайта (22.11.2026); блок хранится в закрытом репозитории ===== -->
+<!--build:trust-clients-->
+<section class="section section--tint" id="clients">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Партнёры</p>
+      <h2>Нам доверяют</h2>
+    </div>
+    <ul class="tr-logos">
+      <li><img src="img/partners/temurkhan.webp" alt="Hotel Temurkhan" loading="lazy" height="48"></li>
+      <li><img src="img/partners/enjoytour.webp" alt="Enjoy Tour" loading="lazy" height="48"></li>
+      <li><img src="img/partners/savdex.svg" alt="SavdEx" loading="lazy" height="48"></li>
+      <li><img src="img/partners/codexlab.webp" alt="Codex" loading="lazy" height="48"></li>
+      <li><img src="img/partners/ilmora.webp" alt="Ilmora" loading="lazy" height="48"></li>
+    </ul>
+  </div>
+</section>
+<!--/build:trust-clients-->
+
+<!-- ===== Заявка (форма -> app.innily.com/lead; js/conv.js) ===== -->
+<section class="section section--tint" id="lead">
+  <div class="wrap wrap--narrow">
+    <div class="head head--center">
+      <p class="eyebrow" data-i18n="cv.lead.eyebrow">Заявка</p>
+      <h2 data-i18n="cv.lead.title">Оставьте заявку — покажем программу</h2>
+      <p class="head__sub" data-i18n="cv.lead.sub">Оставьте контакты — свяжемся, покажем INNILY на примере вашей гостиницы и ответим на вопросы. Бесплатно и без обязательств.</p>
+    </div>
+    <div class="cv-lead" id="cvLead" hidden>
+      <form id="cvForm" novalidate>
+        <div class="cv-grid">
+          <div class="cv-field"><label for="cvName" data-i18n="cv.f.name">Ваше имя</label><input id="cvName" name="name" type="text" maxlength="80" autocomplete="name" required></div>
+          <div class="cv-field"><label for="cvPhone" data-i18n="cv.f.phone">Телефон</label><input id="cvPhone" name="phone" type="tel" maxlength="30" autocomplete="tel" placeholder="+998" required></div>
+          <div class="cv-field"><label for="cvHotel" data-i18n="cv.f.hotel">Гостиница (необязательно)</label><input id="cvHotel" name="hotel" type="text" maxlength="100" autocomplete="organization"></div>
+          <div class="cv-field"><label for="cvCity" data-i18n="cv.f.city">Город (необязательно)</label><input id="cvCity" name="city" type="text" maxlength="60" autocomplete="address-level2"></div>
+          <div class="cv-field"><label for="cvRoomsN" data-i18n="cv.f.rooms">Номеров (необязательно)</label><input id="cvRoomsN" name="rooms" type="text" inputmode="numeric" maxlength="6"></div>
+        </div>
+        <div class="cv-trap" aria-hidden="true"><label>Website <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+        <label class="cv-consent"><input type="checkbox" id="cvConsent" name="consent" value="yes" required>
+          <span><span data-i18n="cv.f.consent1">Я согласен(на) на обработку моих персональных данных в соответствии с</span> <a href="https://innily.com/privacy" target="_blank" rel="noopener" data-i18n="cv.f.consent2">Политикой конфиденциальности</a><span data-i18n="cv.f.consent3">, чтобы со мной связались по поводу программы INNILY</span></span></label>
+        <p class="cv-msg" id="cvMsg" role="status" aria-live="polite"></p>
+        <button class="btn btn--primary" type="submit" id="cvSend" data-i18n="cv.f.send">Отправить заявку</button>
+      </form>
+    </div>
+    <noscript><p class="cv-nojs"><span data-i18n="cv.lead.nojs">Для отправки формы нужен JavaScript. Напишите нам:</span> <a href="mailto:support@innily.com">support@innily.com</a></p></noscript>
+    <!--conv:contact--><div class="cv-contact"><p>Или свяжитесь с нами напрямую</p><div><a class="btn cv-tg " href="https://t.me/+998909851216" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg><span>Написать в Telegram</span></a><a class="cv-phone" href="tel:+998909851216">+998 90 985 12 16</a></div></div><!--/conv:contact-->
+  </div>
+</section>
 
 <!-- ===== Вопросы ===== -->
 <section class="section" id="faq">
@@ -303,18 +778,19 @@
       <h2 data-i18n="q.title">Частые вопросы</h2>
     </div>
     <div class="faq">
-      <details><summary data-i18n="q1.q">Нужен ли постоянный интернет?</summary><p data-i18n="q1.a">Нет. Программа работает на компьютере, база хранится у вас. Интернет нужен только для Telegram-ботов, Google Таблиц, заявок с сайтов и обновлений.</p></details>
+      <details><summary data-i18n="q1.q">Нужен ли постоянный интернет?</summary><p data-i18n="q1.a">Нет. Программа работает на компьютере, база хранится у вас. Интернет нужен для Telegram-ботов, Google Таблиц, облачных функций (виджет на сайте, онлайн-оплата, кабинет в браузере), заявок и обновлений.</p></details>
       <details><summary data-i18n="q2.q">Какой нужен компьютер?</summary><p data-i18n="q2.a">Обычный компьютер или ноутбук с Windows 10 или 11.</p></details>
       <details><summary data-i18n="q3.q">На каких языках работает программа?</summary><p data-i18n="q3.a">Русский, узбекский (латиница) и английский. Язык можно сменить в настройках в любой момент.</p></details>
-      <details><summary data-i18n="q4.q">Может ли директор смотреть из дома?</summary><p data-i18n="q4.a">Да. Через Telegram-бот и кабинет директора в Telegram, а также в режиме просмотра на домашнем компьютере.</p></details>
+      <details><summary data-i18n="q4.q">Может ли директор смотреть из дома?</summary><p data-i18n="q4.a">Да. Через Telegram-бот и кабинет директора в Telegram, в браузере на app.innily.com (только просмотр) и в режиме просмотра на домашнем компьютере.</p></details>
       <details><summary data-i18n="q5.q">Данные в безопасности?</summary><p data-i18n="q5.a">Каждый сотрудник входит под своим паролем и видит только то, что разрешено его роли. База копируется автоматически каждый день, а журнал действий изменить нельзя.</p></details>
-      <details><summary data-i18n="q6.q">Работает ли с Booking.com?</summary><p data-i18n="q6.a">Да: заявки приходят через менеджер каналов Channex или из писем сайтов на вашу почту. Ресепшен подтверждает их одной кнопкой.</p></details>
+      <details><summary data-i18n="q9.q">Что хранится на моём компьютере, а что уходит в облако?</summary><p data-i18n="q9.a">База с гостями, паспортами и оплатами — на вашем компьютере. Облако INNILY директор подключает по желанию. Туда уходят цены, наличие и ограничения по типам номеров, а для кабинета в браузере и листка уборок — числа, даты и номера комнат, без имён, паспортов и телефонов гостей. Заявку с сайта (имя и контакты, которые гость ввёл сам) сервер хранит зашифрованной, пока программа её не заберёт; по онлайн-оплате — сумма и статус, данные карт к нам не попадают. Ресепшен с телефона работает со сквозным шифрованием: сервер эти данные прочитать не может.</p></details>
+      <details><summary data-i18n="q6.q">Работает ли с Booking.com?</summary><p data-i18n="q6.a">Прямого подключения к Booking.com пока нет — мы планируем его. Сейчас заявки с площадок приходят из писем на вашу почту, а ресепшен подтверждает их одной кнопкой. Свои брони и предоплату можно принимать на сайте гостиницы.</p></details>
+      <details><summary data-i18n="q10.q">Можно ли принимать брони и предоплату на сайте гостиницы?</summary><p data-i18n="q10.a">Да. Модуль бронирования вставляется на ваш сайт одной строкой кода, а предоплата идёт через Payme и Click. Для приёма платежей нужен договор гостиницы с Payme или Click. Ресепшен подтверждает каждую заявку.</p></details>
       <details><summary data-i18n="q7.q">Сложно ли научиться?</summary><p data-i18n="q7.a">Нет. Интерфейс простой, а установку и обучение сотрудников мы берём на себя.</p></details>
-      <details><summary data-i18n="q8.q">Сколько стоит?</summary><p data-i18n="q8.a">Стоимость — по запросу. Оставьте заявку, и мы расскажем о цене и условиях.</p></details>
+      <details><summary data-i18n="q8.q">Сколько стоит?</summary><p data-i18n="q8.a">Подписка от 290 000 сум в месяц для гостиницы до 10 номеров, дальше — доплата за каждый номер (таблица в разделе «Тарифы»). Год оплачивается как 10 месяцев. Точный расчёт — в калькуляторе в личном кабинете.</p></details>
     </div>
   </div>
 </section>
-
 
 </main>
 
@@ -322,16 +798,23 @@
   <div class="wrap foot__in">
     <div class="brand brand--foot"><img src="img/logo_96.png" alt="" width="32" height="32"><span class="brand__name">INNILY</span></div>
     <p>© 2026 <a href="https://github.com/pan1ka0" target="_blank" rel="noopener">pan1ka0</a>. <span data-i18n="foot.rights">Все права защищены.</span></p>
-    <p><a href="mailto:support@innily.com">support@innily.com</a></p>
+    <p><a href="mailto:support@innily.com">support@innily.com</a><!--conv:foot--> · <a href="tel:+998909851216">+998 90 985 12 16</a><!--/conv:foot--></p>
+    <!--build:legal-links--><!--/build:legal-links-->
+    <!--build:useful-->
+    <nav class="foot__useful" aria-label="Полезное"><p class="foot__h">Полезное</p><ul><li><a href="/programma-dlya-gostinitsy/">Программа для гостиницы</a></li><li><a href="/shakhmatka-nomerov/">Шахматка номеров</a></li><li><a href="/e-mehmon/">E-mehmon: иностранные гости</a></li><li><a href="/modul-bronirovaniya/">Модуль бронирования</a></li></ul></nav>
+    <!--/build:useful-->
   </div>
 </footer>
 
+<!--conv:float--><a class="cv-float" href="https://t.me/+998909851216" target="_blank" rel="noopener" aria-label="Написать нам в Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.6 13.4 1.9 12c-1-.3-1-1 .2-1.5L20.4 3.4c.9-.3 1.6.2 1.5.9z"/></svg></a><!--/conv:float-->
+
 <div class="lightbox" id="lightbox" hidden>
-  <button type="button" class="lightbox__close" id="lbClose" aria-label="Закрыть">×</button>
+  <button type="button" class="lightbox__close" id="lbClose" aria-label="Закрыть" data-i18n-aria="a.close">×</button>
   <img id="lbImg" src="" alt="">
 </div>
 
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
+<script src="js/conv.js"></script>
 </body>
 </html>
