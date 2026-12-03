@@ -628,10 +628,30 @@ p { margin: 0; }
 .tr-quote figcaption b { color: var(--text); }
 .tr-quote figcaption img { align-self: flex-start; max-width: 140px; height: 32px; width: auto; object-fit: contain; margin-bottom: 8px; }
 .tr-logos__t { margin-top: 44px; }
-.tr-logos { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 36px; justify-content: center; }
-.tr-logos img { height: 48px; width: auto; max-width: 160px; object-fit: contain; opacity: .85; transition: opacity .2s; }
-.tr-logos li:hover img { opacity: 1; }
-:root[data-theme="dark"] .tr-logos img { background: #fff; padding: 6px 10px; border-radius: 10px; }
+/* партнёры — бегущая полоса (два одинаковых ряда, сдвиг на ширину одного) */
+.tr-marquee { display: flex; overflow: hidden; gap: 0; padding: 8px 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.tr-logos { list-style: none; padding: 0 12px; margin: 0; display: flex; flex: none; align-items: center; gap: 24px;
+  animation: tr-run 32s linear infinite; }
+.tr-marquee:hover .tr-logos, .tr-marquee:focus-within .tr-logos { animation-play-state: paused; }
+.tr-logos li { flex: none; width: 240px; height: 124px; display: flex; align-items: center; justify-content: center;
+  background: var(--surface, #fff); border: 1px solid var(--border); border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(20,16,40,.06); padding: 18px 26px; box-sizing: border-box; }
+.tr-logos a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.tr-logos img { height: auto; max-height: 72px; width: auto; max-width: 100%; object-fit: contain; transition: transform .25s; }
+.tr-logos li:hover img { transform: scale(1.05); }
+/* тёмная тема: одинаковые светлые «плитки» без ярких белых рамок вокруг каждой картинки */
+/* тёмная тема: логотипы одним белым цветом на тёмной плитке (цветные тёмные логотипы на тёмном фоне не видны) */
+:root[data-theme="dark"] .tr-logos li { background: rgba(255,255,255,.04); border-color: var(--border); box-shadow: none; } :root[data-theme="dark"] .tr-logos img { filter: brightness(0) invert(1); opacity: .82; } :root[data-theme="dark"] .tr-logos li:hover img { opacity: 1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tr-logos li { background: rgba(255,255,255,.04); border-color: var(--border); box-shadow: none; } :root:not([data-theme="light"]) .tr-logos img { filter: brightness(0) invert(1); opacity: .82; } :root:not([data-theme="light"]) .tr-logos li:hover img { opacity: 1; } }
+@keyframes tr-run { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@media (max-width: 640px) { .tr-logos { gap: 16px; padding: 0 8px; animation-duration: 24s; }
+  .tr-logos li { width: 168px; height: 92px; padding: 14px 18px; } .tr-logos img { max-height: 56px; } }
+@media (prefers-reduced-motion: reduce) {
+  .tr-marquee { flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
+  .tr-logos { animation: none; flex-wrap: wrap; justify-content: center; }
+  .tr-logos[aria-hidden="true"] { display: none; } }
 .foot__legal { margin: 0; }
 .foot__legal a { margin: 0 2px; }
 /* юридические страницы */
